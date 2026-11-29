@@ -174,5 +174,9 @@
  "cal-yfUZBdi8vMdBfAT": {
   "name": "Personal",
   "trusted": false
+ },
+ "cal-8x55tE86VtAD07z": {
+  "name": "Supabase Community Events",
+  "trusted": false
  }
 }

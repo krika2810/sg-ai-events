@@ -85,127 +85,6 @@
   ]
  },
  {
-  "id": "evt-RB0i5Q4h9QeP5KL",
-  "url": "https://lu.ma/gdgsg-devfest26-am",
-  "name": "DevFest Singapore 2026: Architecting for the Agentic Era",
-  "start": "2026-11-28T01:00:00.000Z",
-  "end": "2026-11-28T04:30:00.000Z",
-  "tz": "Asia/Singapore",
-  "virtual": false,
-  "sg": true,
-  "venue": "80 Pasir Panjang Rd, Singapore 117372",
-  "hosts": [
-   "Daniel Low",
-   "Joshua Tan",
-   "Hsiao Ting"
-  ],
-  "calendar": "GDG Singapore",
-  "calendar_id": "cal-LVWZwZgOAe63Rwv",
-  "cover": "https://images.lumacdn.com/uploads/se/65dc7995-5298-47fd-83f3-20e122717efe.jpg",
-  "guests": 0,
-  "vendors": [],
-  "source": "cal:cal-LVWZwZgOAe63Rwv",
-  "kind": "luma",
-  "first_seen": "2026-10-02",
-  "last_seen": "2026-11-28"
- },
- {
-  "id": "evt-h4LRoWZJwR7H3Bb",
-  "url": "https://luma.com/cheeg4s2",
-  "name": "AI Voice Hackathon",
-  "start": "2026-11-28T09:00:00.000Z",
-  "end": "2026-11-28T14:00:00.000Z",
-  "tz": "Asia/Singapore",
-  "virtual": false,
-  "sg": true,
-  "venue": "JTC LaunchPad, Singapore",
-  "hosts": [
-   "Alan Brown",
-   "An Ting (SGInnovate)",
-   "Rajesh",
-   "Ashley Leow"
-  ],
-  "calendar": "Personal",
-  "calendar_id": "cal-aXsM7Hdr8g2OXlv",
-  "cover": "https://images.lumacdn.com/uploads/sm/0882346e-5f59-4ca4-b0f5-06033b5e5b53.png",
-  "guests": null,
-  "vendors": [
-   "OpenAI",
-   "ElevenLabs",
-   "Lovable",
-   "Inworld"
-  ],
-  "source": "manual-owning-page-check+curated-annotations",
-  "kind": "manual",
-  "note": "SGInnovate says no venue Wi-Fi: bring a mobile hotspot. Registration requires approval.",
-  "credits": "Organiser states each participant receives US$100 Lovable, US$100 OpenAI API and US$100 Codex credits. Winner prizes are separate. Checked 21 Nov 2026; read the event page for redemption terms.",
-  "credits_kind": "credits",
-  "first_seen": "2026-11-21",
-  "last_seen": "2026-11-21",
-  "curated_location_note": "Venue sources disagree: Luma lists 73A; SGInnovate lists 73B / The Meeting Point. Check the exact block on your ticket.",
-  "annotation_checked_at": "2026-11-21T18:51:00+08:00",
-  "annotation_sources": [
-   "https://luma.com/cheeg4s2",
-   "https://www.sginnovate.com/event/sginnovate-x-jtc-x-pathwise-academy-ai-voice-hackathon"
-  ]
- },
- {
-  "id": "meetup-317491152",
-  "name": "AI from zero: your first hour with AI (no coding, no jargon)",
-  "url": "https://www.meetup.com/aumos-singapore-ai-builders-open-source/events/317491152/",
-  "start": "2026-11-28T13:30:00+08:00",
-  "end": "2026-11-28T14:45:00+08:00",
-  "tz": "Asia/Singapore",
-  "virtual": true,
-  "sg": false,
-  "venue": "Online",
-  "hosts": [
-   "AI for Everyone Singapore | Beginner to Expert",
-   "AumOS"
-  ],
-  "calendar": "AumOS",
-  "calendar_id": null,
-  "cover": null,
-  "guests": null,
-  "vendors": [],
-  "source": "manual-verified-meetup",
-  "kind": "manual",
-  "note": "Free, beginner-only 75-minute worldwide online session; RSVP for room link. No background or paid AI account required; phone or laptop. Free AI chat account optional. Organizer says participants try five everyday AI tasks and learn to protect private data, check answers, and know when not to use AI. No attendee credits or event perks stated.",
-  "first_seen": "2026-11-28",
-  "last_seen": "2026-11-28",
-  "annotation_checked_at": "2026-11-28",
-  "annotation_sources": [
-   "https://www.meetup.com/aumos-singapore-ai-builders-open-source/events/317491152/"
-  ]
- },
- {
-  "id": "evt-bkxPwIC9vHw8y8p",
-  "url": "https://lu.ma/9yk2ex2q",
-  "name": "Cambridge Codex Meetup",
-  "start": "2026-11-28T14:00:00.000Z",
-  "end": "2026-11-28T15:00:00.000Z",
-  "tz": "Europe/London",
-  "virtual": true,
-  "sg": false,
-  "venue": "Online",
-  "hosts": [
-   "Alexandra Tran",
-   "Pauline P. Narvas",
-   "Rhiannon Payne"
-  ],
-  "calendar": "Codex Community Events",
-  "calendar_id": "cal-63UOFcweB97l2gc",
-  "cover": "https://images.lumacdn.com/uploads/jr/418bf5e2-9de2-410f-ad65-157f417215e7.jpg",
-  "guests": 29,
-  "vendors": [
-   "OpenAI"
-  ],
-  "source": "cal:Codex Community Events",
-  "kind": "luma",
-  "first_seen": "2026-11-25",
-  "last_seen": "2026-11-28"
- },
- {
   "id": "evt-uvWfw0VIHAEzg9k",
   "url": "https://lu.ma/1u8sl5mg",
   "name": "Hebbian x Gemini Robotics and Physical AI Hackathon 2026",
@@ -224,15 +103,58 @@
   ],
   "calendar": "Personal",
   "calendar_id": "cal-PcGgD9J40FZQDOQ",
-  "cover": "https://images.lumacdn.com/uploads/dz/5344c7ed-ab4e-4b4d-ba0f-7a736f898faf.png",
+  "cover": "https://images.lumacdn.com/uploads/zh/70e8eda4-487d-43d6-9b77-f281b86d3d1f.png",
   "guests": 0,
   "vendors": [
    "Google"
   ],
-  "source": "cal:Google DeepMind+cal:cal-6iIeDGNQ7vK8cfx+cal:cal-PcGgD9J40FZQDOQ",
+  "source": "cal:Google DeepMind+cal:cal-6iIeDGNQ7vK8cfx+cal:cal-PcGgD9J40FZQDOQ+curated-annotations",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-28"
+  "last_seen": "2026-11-28",
+  "note": "Free, in-person physical AI/robotics hackathon for age 18+ teams of exactly 4; each team gets an SO-101 robot arm. Organizer deadline Nov 25; registration requires host approval. Luma reports event full with waitlist; AISEA also reports sold out/waitlist and separately shows a conflicting remaining-spots figure. Do not imply new registrations are available. Winner-only cash prizes: US$2,500 + M6 Mac Mini (1st), US$1,250 (2nd), US$750 (3rd). No attendee credits stated.",
+  "credits": "Winner-only cash prizes: US$2,500 + M6 Mac Mini (1st), US$1,250 (2nd), US$750 (3rd). No attendee credits stated.",
+  "credits_kind": "perk",
+  "annotation_checked_at": "2026-11-29",
+  "annotation_sources": [
+   "https://hebbianrobotics.com/hackathon/",
+   "https://luma.com/1u8sl5mg",
+   "https://www.aisea.builders/en/events"
+  ]
+ },
+ {
+  "id": "manual-onepa-ai-everyday-life-2026-11-29",
+  "url": "https://www.onepa.gov.sg/events/ai-for-everyday-life-e44961566",
+  "name": "AI For Everyday Life",
+  "start": "2026-11-29T06:00:00+00:00",
+  "end": "2026-11-29T08:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Changi Simei CC Level 3 Community Cafe, Singapore 529915",
+  "hosts": [
+   "OneChangiSimei"
+  ],
+  "calendar": "OnePA",
+  "calendar_id": null,
+  "cover": null,
+  "guests": null,
+  "vendors": [
+   "OpenAI",
+   "Anthropic",
+   "Microsoft"
+  ],
+  "source": "onepa+curated-annotations",
+  "kind": "manual",
+  "note": "Hands-on beginner workshop on using ChatGPT, Claude and Copilot for everyday tasks. OnePA lists the event for 2–4 PM SGT on Nov 29 and says registration closes Nov 29. Vacancies and pricing require login; additional fees or discounts may apply at checkout. Seats are described as limited, but current availability is unknown.",
+  "fee": "Unknown; OnePA login required to see pricing. Additional fee(s) and/or discount(s) may apply at checkout.",
+  "fee_label": "Price and vacancies not visible without login",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "annotation_checked_at": "2026-11-29",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/events/ai-for-everyday-life-e44961566"
+  ]
  },
  {
   "id": "evt-sGJ8EMPXA8hpGsX",
@@ -253,7 +175,7 @@
   "calendar": "Claude SG Community",
   "calendar_id": "cal-Dkjza6RmAxAYMWj",
   "cover": "https://images.lumacdn.com/uploads/9e/ec926c91-c418-4d08-bbe6-2b600546c00f.png",
-  "guests": 423,
+  "guests": 422,
   "vendors": [
    "Anthropic"
   ],
@@ -379,7 +301,7 @@
   "calendar": "Flourishing Futures | AI for Human Possibilities",
   "calendar_id": "cal-l8NkM2ubBP0jVhc",
   "cover": "https://images.lumacdn.com/uploads/t0/71145dca-5cd1-4bbd-89f3-26c7f142698f.png",
-  "guests": 50,
+  "guests": 52,
   "vendors": [],
   "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:cal-l8NkM2ubBP0jVhc",
   "kind": "luma",
@@ -459,7 +381,7 @@
   "calendar": "Personal",
   "calendar_id": "cal-57Dw7zs7MJshkMF",
   "cover": "https://images.lumacdn.com/uploads/zg/4c892f2b-fb6f-454f-b991-cfc978a75c6a.png",
-  "guests": 54,
+  "guests": 59,
   "vendors": [],
   "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:cal-57Dw7zs7MJshkMF",
   "kind": "luma",
@@ -578,7 +500,7 @@
   "calendar": "The AI Collective",
   "calendar_id": "cal-E74MDlDKBaeAwXK",
   "cover": "https://images.lumacdn.com/uploads/1w/b96d75b8-f247-4e4e-a0a9-cc8b9f80f562.png",
-  "guests": 25,
+  "guests": 26,
   "vendors": [],
   "source": "cal:The AI Collective",
   "kind": "luma",
@@ -629,7 +551,7 @@
   "cover": "https://images.lumacdn.com/uploads/61/d651222f-fa60-4932-8587-f398461579f7.png",
   "guests": 220,
   "vendors": [],
-  "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:cal-RJzlehiWa4JSyuL+curated-annotations",
+  "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:cal-RJzlehiWa4JSyuL+cal:cal-8x55tE86VtAD07z+curated-annotations",
   "kind": "luma",
   "first_seen": "2026-11-20",
   "last_seen": "2026-11-28",
@@ -841,7 +763,7 @@
   "calendar": "Personal",
   "calendar_id": "cal-nKCyp2f0b6rvJUm",
   "cover": "https://images.lumacdn.com/uploads/xf/dbc9e2cb-0fb9-4bbb-8f72-d0f1cb95605d.png",
-  "guests": 228,
+  "guests": 229,
   "vendors": [
    "Google"
   ],
@@ -948,7 +870,7 @@
   "calendar": "Personal",
   "calendar_id": "cal-7xEpna9688PSFwd",
   "cover": "https://images.lumacdn.com/uploads/sm/50fa7cf7-8f27-4b15-8b1c-3861590d099f.jpg",
-  "guests": 79,
+  "guests": 88,
   "vendors": [],
   "source": "cal:The AI Capitol / OpenBuilder+curated-annotations",
   "kind": "luma",
@@ -1056,7 +978,7 @@
   "calendar": "Personal",
   "calendar_id": "cal-7xEpna9688PSFwd",
   "cover": "https://images.lumacdn.com/uploads/38/f34d0e95-78fe-46a5-aa62-f0bea3905204.jpg",
-  "guests": 7,
+  "guests": 8,
   "vendors": [],
   "source": "cal:The AI Capitol / OpenBuilder",
   "kind": "luma",
@@ -1111,7 +1033,7 @@
   "calendar": "Claude SG Community",
   "calendar_id": "cal-Dkjza6RmAxAYMWj",
   "cover": "https://images.lumacdn.com/uploads/yd/4d6ddc77-1fc5-43db-b93a-0f68ce87a821.png",
-  "guests": 243,
+  "guests": 255,
   "vendors": [
    "Anthropic"
   ],
@@ -1170,6 +1092,39 @@
   "note": "Two-day academic and industry conference on AI governance and liability, Dec 10-11. Official page confirms dates and venue.",
   "first_seen": "2026-09-18",
   "last_seen": "2026-11-21"
+ },
+ {
+  "id": "evt-NsvUUaMGfes9Y86",
+  "url": "https://lu.ma/supabase-builder-day-singapore",
+  "name": "Supabase Builder Day: Singapore",
+  "start": "2026-12-10T10:00:00.000Z",
+  "end": "2026-12-10T13:30:00.000Z",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Lorong AI @ One-North, 69 Ayer Rajah Cres., Level 3 Vidacity, Singapore 139961",
+  "hosts": [
+   "Pamela Chia",
+   "Alexis Low",
+   "Lorong AI"
+  ],
+  "calendar": "Supabase Community Events",
+  "calendar_id": "cal-8x55tE86VtAD07z",
+  "cover": "https://images.lumacdn.com/api-uploads/o7/40afce40-3059-4ac6-8a87-d43ca063699b.png",
+  "guests": 163,
+  "vendors": [],
+  "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:cal-8x55tE86VtAD07z+curated-annotations",
+  "kind": "luma",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "note": "In-person 90-minute build challenge at Lorong AI on Dec 10, 6:00–9:00 PM SGT. Supabase organizer page and event-specific Luma schedule both list check-in from 6:00 PM, winner announcements and wrap at 9:00 PM; an independent report of 19:30 does not match this event-specific schedule. Singapore city winners: 1st gets Meta Quest 3 512GB, US$300 Supabase credits and swag; 2nd and 3rd each get US$150 credits and swag. All city top 3 qualify for global finals; global finalists can win additional US$1,000 / $750 / $500 credits by global rank. Credits are prizes, not general attendee credits.",
+  "credits": "Winner-only city prizes: 1st, Meta Quest 3 512GB + US$300 Supabase credits + swag; 2nd and 3rd, US$150 credits + swag each. Top 3 qualify for global finals, where the top global ranks can win additional $1,000 / $750 / $500 credits. No general attendee credits stated.",
+  "credits_kind": "perk",
+  "annotation_checked_at": "2026-11-29",
+  "annotation_sources": [
+   "https://luma.com/supabase-builder-day-singapore",
+   "https://supabase.com/builderday"
+  ]
  },
  {
   "id": "manual-codex-bootcamp-201",
@@ -1258,7 +1213,7 @@
   "calendar": "Personal",
   "calendar_id": "cal-7xEpna9688PSFwd",
   "cover": "https://images.lumacdn.com/uploads/81/e6cea801-387d-4843-8088-2e2693050874.jpg",
-  "guests": 6,
+  "guests": 7,
   "vendors": [],
   "source": "cal:The AI Capitol / OpenBuilder",
   "kind": "luma",
@@ -1405,7 +1360,7 @@
   "calendar": "Personal",
   "calendar_id": "cal-7xEpna9688PSFwd",
   "cover": "https://images.lumacdn.com/uploads/ai/41579743-d3a2-49a7-8f32-570e9ad790e2.jpg",
-  "guests": 397,
+  "guests": 404,
   "vendors": [
    "AWS"
   ],
@@ -1538,7 +1493,7 @@
   "calendar": "AI Builders",
   "calendar_id": "cal-PKazQdrRmpFJSXz",
   "cover": "https://images.lumacdn.com/uploads/wu/77f88aee-5514-4f2f-a3ae-9d5b945d106a.png",
-  "guests": 182,
+  "guests": 187,
   "vendors": [
    "Qwen / Alibaba",
    "Daytona",
@@ -1642,7 +1597,7 @@
   "calendar": "AI Builders",
   "calendar_id": "cal-PKazQdrRmpFJSXz",
   "cover": "https://images.lumacdn.com/uploads/99/1fcbe214-5be1-4373-8c77-b6fffc19a3bc.png",
-  "guests": 108,
+  "guests": 109,
   "vendors": [],
   "source": "cal:AI Builders",
   "kind": "luma",
@@ -1688,7 +1643,7 @@
   "calendar": "AI Builders",
   "calendar_id": "cal-PKazQdrRmpFJSXz",
   "cover": "https://images.lumacdn.com/uploads/tv/fa3f965c-5c2b-4a08-bf06-df4aeff6ef99.png",
-  "guests": 151,
+  "guests": 153,
   "vendors": [],
   "source": "cal:AI Builders",
   "kind": "luma",
@@ -1746,6 +1701,36 @@
   "last_seen": "2026-11-28"
  },
  {
+  "id": "evt-YzFmj97zacuCL29",
+  "url": "https://lu.ma/base44jan14",
+  "name": "Vibe Coders Jam Session: feat. Base44",
+  "start": "2027-01-14T11:00:00.000Z",
+  "end": "2027-01-14T14:00:00.000Z",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Singapore",
+  "hosts": [
+   "AI Builders"
+  ],
+  "calendar": "AI Builders",
+  "calendar_id": "cal-PKazQdrRmpFJSXz",
+  "cover": "https://images.lumacdn.com/uploads/p6/3e8dedfa-780d-4f56-b191-e1a8e247d555.png",
+  "guests": 0,
+  "vendors": [
+   "Base44"
+  ],
+  "source": "cal:AI Builders+curated-annotations",
+  "kind": "luma",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "note": "Free, host approval required. In-person AI builder session in Singapore; exact location is disclosed after registration. Agenda lists 7 PM opening and 10 PM wrap but does not state a calendar date/time zone in the retrieved listing; retained feed schedule is Jan 14 7–10 PM SGT. Snacks/drinks provided. No attendee credits stated.",
+  "annotation_checked_at": "2026-11-29",
+  "annotation_sources": [
+   "https://lu.ma/base44jan14"
+  ]
+ },
+ {
   "id": "meetup-317403896",
   "name": "Jan 14 - MCP, Agents and Skills Meetup",
   "url": "https://www.meetup.com/singapore-computer-vision-meetup/events/317403896/",
@@ -1769,6 +1754,36 @@
   "kind": "meetup",
   "first_seen": "2026-11-20",
   "last_seen": "2026-11-20"
+ },
+ {
+  "id": "evt-FWyvGw18CyRk53r",
+  "url": "https://lu.ma/oxylabssg",
+  "name": "200 OK: Web Data for AI Agents Hackathon by Oxylabs",
+  "start": "2027-01-16T06:00:00.000Z",
+  "end": "2027-01-16T10:00:00.000Z",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Singapore",
+  "hosts": [
+   "AI Builders"
+  ],
+  "calendar": "AI Builders",
+  "calendar_id": "cal-PKazQdrRmpFJSXz",
+  "cover": "https://images.lumacdn.com/uploads/pw/037349c9-5689-4edb-8c9f-8e176238d68d.png",
+  "guests": 0,
+  "vendors": [],
+  "source": "cal:AI Builders+curated-annotations",
+  "kind": "luma",
+  "first_seen": "2026-11-28",
+  "last_seen": "2026-11-28",
+  "note": "Free registration is subject to host approval. Organizers say participants receive credits for the full Oxylabs stack (Proxies, Web Unblocker, Web Scraper API, Agent Browser, Video Data); amount/eligibility details not stated. Event is a one-day AI-agent web-data hackathon at NUS; credit distribution at 2:50–3:00 PM SGT.",
+  "credits": "Participants receive credits for the Oxylabs stack (Proxies, Web Unblocker, Web Scraper API, Agent Browser and Video Data); amounts and exact terms not stated. Organizer schedule includes credit distribution.",
+  "credits_kind": "credits",
+  "annotation_checked_at": "2026-11-29",
+  "annotation_sources": [
+   "https://luma.com/oxylabssg"
+  ]
  },
  {
   "id": "meetup-317517539",

@@ -2210,35 +2210,6 @@
   ]
  },
  {
-  "id": "meetup-317491152",
-  "name": "AI from zero: your first hour with AI (no coding, no jargon)",
-  "url": "https://www.meetup.com/aumos-singapore-ai-builders-open-source/events/317491152/",
-  "start": "2026-11-28T13:30:00+08:00",
-  "end": "2026-11-28T14:45:00+08:00",
-  "tz": "Asia/Singapore",
-  "virtual": true,
-  "sg": false,
-  "venue": "Online",
-  "hosts": [
-   "AI for Everyone Singapore | Beginner to Expert",
-   "AumOS"
-  ],
-  "calendar": "AumOS",
-  "calendar_id": null,
-  "cover": null,
-  "guests": null,
-  "vendors": [],
-  "source": "manual-verified-meetup",
-  "kind": "manual",
-  "note": "Free, beginner-only 75-minute worldwide online session; RSVP for room link. No background or paid AI account required; phone or laptop. Free AI chat account optional. Organizer says participants try five everyday AI tasks and learn to protect private data, check answers, and know when not to use AI. No attendee credits or event perks stated.",
-  "first_seen": "2026-11-28",
-  "last_seen": "2026-11-28",
-  "annotation_checked_at": "2026-11-28",
-  "annotation_sources": [
-   "https://www.meetup.com/aumos-singapore-ai-builders-open-source/events/317491152/"
-  ]
- },
- {
   "id": "meetup-317603324",
   "url": "https://www.meetup.com/ksug-sg/events/317603324/",
   "source": "manual-verified-meetup",
@@ -2271,6 +2242,109 @@
   "annotation_sources": [
    "https://luma.com/fm7lotyu",
    "https://allevents.in/singapore/agent-network-night-openbuilder-x-five-degrees/4700031128842348"
+  ]
+ },
+ {
+  "id": "evt-NsvUUaMGfes9Y86",
+  "url": "https://luma.com/supabase-builder-day-singapore",
+  "note": "In-person 90-minute build challenge at Lorong AI on Dec 10, 6:00–9:00 PM SGT. Supabase organizer page and event-specific Luma schedule both list check-in from 6:00 PM, winner announcements and wrap at 9:00 PM; an independent report of 19:30 does not match this event-specific schedule. Singapore city winners: 1st gets Meta Quest 3 512GB, US$300 Supabase credits and swag; 2nd and 3rd each get US$150 credits and swag. All city top 3 qualify for global finals; global finalists can win additional US$1,000 / $750 / $500 credits by global rank. Credits are prizes, not general attendee credits.",
+  "annotation_checked_at": "2026-11-29",
+  "annotation_sources": [
+   "https://luma.com/supabase-builder-day-singapore",
+   "https://supabase.com/builderday"
+  ],
+  "credits": "Winner-only city prizes: 1st, Meta Quest 3 512GB + US$300 Supabase credits + swag; 2nd and 3rd, US$150 credits + swag each. Top 3 qualify for global finals, where the top global ranks can win additional $1,000 / $750 / $500 credits. No general attendee credits stated.",
+  "credits_kind": "perk"
+ },
+ {
+  "id": "evt-FWyvGw18CyRk53r",
+  "url": "https://luma.com/oxylabssg",
+  "note": "Free registration is subject to host approval. Organizers say participants receive credits for the full Oxylabs stack (Proxies, Web Unblocker, Web Scraper API, Agent Browser, Video Data); amount/eligibility details not stated. Event is a one-day AI-agent web-data hackathon at NUS; credit distribution at 2:50–3:00 PM SGT.",
+  "annotation_checked_at": "2026-11-29",
+  "annotation_sources": [
+   "https://luma.com/oxylabssg"
+  ],
+  "credits": "Participants receive credits for the Oxylabs stack (Proxies, Web Unblocker, Web Scraper API, Agent Browser and Video Data); amounts and exact terms not stated. Organizer schedule includes credit distribution.",
+  "credits_kind": "credits"
+ },
+ {
+  "id": "evt-YzFmj97zacuCL29",
+  "url": "https://lu.ma/base44jan14",
+  "note": "Free, host approval required. In-person AI builder session in Singapore; exact location is disclosed after registration. Agenda lists 7 PM opening and 10 PM wrap but does not state a calendar date/time zone in the retrieved listing; retained feed schedule is Jan 14 7–10 PM SGT. Snacks/drinks provided. No attendee credits stated.",
+  "annotation_checked_at": "2026-11-29",
+  "annotation_sources": [
+   "https://lu.ma/base44jan14"
+  ]
+ },
+ {
+  "id": "evt-hebbian-gemini-robotics-2026-11-29",
+  "url": "https://luma.com/1u8sl5mg",
+  "name": "Hebbian x Gemini Robotics and Physical AI Hackathon 2026",
+  "start": "2026-11-29T01:00:00+00:00",
+  "end": "2026-11-29T11:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Lorong AI @ One-North, 69 Ayer Rajah Cres., Level 3 Vidacity, Singapore 139961",
+  "hosts": [
+   "Hebbian Robotics",
+   "Google DeepMind",
+   "Embodied AI Center",
+   "Lorong AI"
+  ],
+  "calendar": "Hebbian Robotics",
+  "calendar_id": null,
+  "cover": null,
+  "guests": null,
+  "vendors": [
+   "Google"
+  ],
+  "source": "manual-verified-organizer",
+  "kind": "manual",
+  "note": "Free, in-person physical AI/robotics hackathon for age 18+ teams of exactly 4; each team gets an SO-101 robot arm. Organizer deadline Nov 25; registration requires host approval. Luma reports event full with waitlist; AISEA also reports sold out/waitlist and separately shows a conflicting remaining-spots figure. Do not imply new registrations are available. Winner-only cash prizes: US$2,500 + M6 Mac Mini (1st), US$1,250 (2nd), US$750 (3rd). No attendee credits stated.",
+  "credits": "Winner-only cash prizes: US$2,500 + M6 Mac Mini (1st), US$1,250 (2nd), US$750 (3rd). No attendee credits stated.",
+  "credits_kind": "perk",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "annotation_checked_at": "2026-11-29",
+  "annotation_sources": [
+   "https://hebbianrobotics.com/hackathon/",
+   "https://luma.com/1u8sl5mg",
+   "https://www.aisea.builders/en/events"
+  ]
+ },
+ {
+  "id": "manual-onepa-ai-everyday-life-2026-11-29",
+  "url": "https://www.onepa.gov.sg/events/ai-for-everyday-life-e44961566",
+  "name": "AI For Everyday Life",
+  "start": "2026-11-29T06:00:00+00:00",
+  "end": "2026-11-29T08:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Changi Simei CC Level 3 Community Cafe, Singapore 529915",
+  "hosts": [
+   "OneChangiSimei"
+  ],
+  "calendar": "OnePA",
+  "calendar_id": null,
+  "cover": null,
+  "guests": null,
+  "vendors": [
+   "OpenAI",
+   "Anthropic",
+   "Microsoft"
+  ],
+  "source": "onepa",
+  "kind": "manual",
+  "note": "Hands-on beginner workshop on using ChatGPT, Claude and Copilot for everyday tasks. OnePA lists the event for 2–4 PM SGT on Nov 29 and says registration closes Nov 29. Vacancies and pricing require login; additional fees or discounts may apply at checkout. Seats are described as limited, but current availability is unknown.",
+  "fee": "Unknown; OnePA login required to see pricing. Additional fee(s) and/or discount(s) may apply at checkout.",
+  "fee_label": "Price and vacancies not visible without login",
+  "first_seen": "2026-11-29",
+  "last_seen": "2026-11-29",
+  "annotation_checked_at": "2026-11-29",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/events/ai-for-everyday-life-e44961566"
   ]
  }
 ]
