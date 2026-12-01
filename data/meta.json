@@ -1,8 +1,8 @@
 {
- "refreshed_at": "2026-11-30T01:09:39+00:00",
- "event_count": 86,
- "sg_count": 53,
- "virtual_count": 33,
- "new_today": 4,
- "coverage_note": "Checked Luma feeds and AI/community calendars, selected Meetup groups, SGInnovate, OnePA event listings, and targeted online AI/hackathon sources on 30 Nov SGT. Coverage is partial; some pages return limited detail, Meetup-only events may be missing, and registration status/availability can change."
+ "refreshed_at": "2026-11-30T23:08:40+00:00",
+ "event_count": 100,
+ "sg_count": 62,
+ "virtual_count": 38,
+ "new_today": 8,
+ "coverage_note": "Checked Luma feeds and AI/community calendars, selected Meetup groups, SGInnovate, OnePA event listings, and targeted online AI/hackathon sources on 1 Dec SGT. Coverage is partial; some pages return limited detail, Meetup-only events may be missing, and registration status/availability can change."
 }

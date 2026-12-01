@@ -466,7 +466,7 @@ def merge_curated_events(kept, manual_events, old_events, today):
             for field in display_fields:
                 if field in m:
                     live[field] = m[field]
-            if live.get("end"):
+            if live.get("end") and not (m.get("end_unconfirmed") and m.get("end") == live.get("end")):
                 live.pop("end_unconfirmed", None)
                 live.pop("schedule_review_due", None)
             live["first_seen"] = (previous or {}).get("first_seen") or m.get("first_seen") or today
