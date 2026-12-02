@@ -57,8 +57,8 @@ class SGInnovateSchedule(unittest.TestCase):
  def test_same_sginnovate_url(self):
   self.assertEqual(r.event_url_key('https://www.sginnovate.com/event/example'),r.event_url_key('https://sginnovate.com/event/example'))
 class UnknownEnd(unittest.TestCase):
- def test_amd_structured_end_retains_visible_uncertainty(self):
-  es=json.loads((P/'data/events.json').read_text());e=next(x for x in es if x['id']=='manual-amd-ai-league-2026');self.assertEqual(e['end'],'2026-12-01T19:00:00Z');self.assertTrue(e['end_unconfirmed']);self.assertEqual(e['schedule_review_due'],'2026-12-02');self.assertIn('through Dec 1',e['note']);self.assertIn('DeepLearning.AI Pro',e['credits']);self.assertIn('eligibility and redemption terms',e['credits']);self.assertIn('registration is closed',e['credits']);self.assertNotIn('Nov 14',e['credits'])
+ def test_expired_amd_league_is_removed(self):
+  es=json.loads((P/'data/events.json').read_text());self.assertFalse(any(x['id']=='manual-amd-ai-league-2026' for x in es))
  def test_review_date_is_not_expiry(self):
   e=next(x for x in json.loads((P/'data/events.json').read_text())if x['id']=='manual-concordium-trusted-agents-2026');self.assertEqual(e['schedule_review_due'],'2026-12-12');self.assertNotEqual(e.get('end'),e['schedule_review_due'])
  def test_live_confirmed_end_clears_uncertainty(self):

@@ -1,36 +1,5 @@
 [
  {
-  "id": "manual-amd-ai-league-2026",
-  "url": "https://lablab.build/ai-hackathons/amd-lablab-ai-academy-challenge",
-  "name": "AMD AI League (lablab.ai, online)",
-  "start": "2026-09-01T00:00:00.000Z",
-  "end": "2026-12-01T19:00:00Z",
-  "tz": "Asia/Singapore",
-  "virtual": true,
-  "sg": false,
-  "venue": "",
-  "hosts": [
-   "AMD",
-   "lablab.ai"
-  ],
-  "source": "manual+curated-annotations",
-  "kind": "manual",
-  "first_seen": "2026-11-06",
-  "last_seen": "2026-11-06",
-  "credits": "Rechecked 1 Dec 2026: registration is closed. Approved participants may continue earning points through Dec 1; the organizer says this is the final day and Match 4 is the final match. Eligible new AMD Developer Program members can claim US$100 AMD GPU credits; one month of DeepLearning.AI Pro is advertised, with eligibility and redemption terms unstated. Match 4 has separate conditional prizes, including cash and credits for top submissions.",
-  "credits_kind": "perk",
-  "note": "The organiser page structured data gives an end of Dec 1, 2026 at 19:00 UTC (Dec 2, 3:00 AM SGT). Visible copy says the League ends Dec 1 and approved participants may earn points through Dec 1, but does not state the exact cutoff time. End remains unconfirmed; recheck after Dec 1.",
-  "vendors": [
-   "AMD"
-  ],
-  "end_unconfirmed": true,
-  "schedule_review_due": "2026-12-02",
-  "annotation_checked_at": "2026-12-01T07:00:00+08:00",
-  "annotation_sources": [
-   "https://lablab.build/ai-hackathons/amd-lablab-ai-academy-challenge"
-  ]
- },
- {
   "id": "manual-kiroween-2026",
   "url": "https://kiroween.devpost.com/",
   "name": "Kiroween 2026 hackathon (Kiro, online)",
@@ -86,59 +55,6 @@
   ]
  },
  {
-  "id": "evt-9UaAQsNCyFTUR2l",
-  "url": "https://lu.ma/4l1jvkqn",
-  "name": "Do Different Models Learn the Same World?",
-  "start": "2026-12-01T07:00:00.000Z",
-  "end": "2026-12-01T09:00:00.000Z",
-  "tz": "Asia/Singapore",
-  "virtual": false,
-  "sg": true,
-  "venue": "Lorong AI @ One-North, 69 Ayer Rajah Cres., Singapore 139961",
-  "hosts": [
-   "Lorong AI"
-  ],
-  "calendar": "Lorong AI",
-  "calendar_id": "cal-6iIeDGNQ7vK8cfx",
-  "cover": "https://images.lumacdn.com/event-covers/se/6129ae39-5ee5-4a95-9321-109438c55044.jpg",
-  "guests": 0,
-  "vendors": [],
-  "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:cal-6iIeDGNQ7vK8cfx+curated-annotations",
-  "kind": "luma",
-  "first_seen": "2026-11-28",
-  "last_seen": "2026-11-30",
-  "note": "Host approval required. Listing has no event-specific attendee credits or perks stated.",
-  "annotation_checked_at": "2026-11-28",
-  "annotation_sources": [
-   "https://luma.com/4l1jvkqn"
-  ]
- },
- {
-  "id": "evt-7MgAMG3l6epT0rk",
-  "url": "https://lu.ma/spacexsi-yjt7",
-  "name": "Grok Bot for Creators · Nairobi",
-  "start": "2026-12-01T17:00:00.000Z",
-  "end": "2026-12-01T18:00:00.000Z",
-  "tz": "Africa/Nairobi",
-  "virtual": true,
-  "sg": false,
-  "venue": "Online",
-  "hosts": [
-   "Felix Jumason"
-  ],
-  "calendar": "SpaceXSI for Nairobi, Kenya, Africa",
-  "calendar_id": "cal-pUsbylvDdkG2Bhk",
-  "cover": "https://images.lumacdn.com/api-uploads/k3/1ba765a0-fa86-49b0-a3d9-88a198c72a4b.png",
-  "guests": 60,
-  "vendors": [
-   "xAI / SpaceXAI"
-  ],
-  "source": "cal:SpaceXAI Community",
-  "kind": "luma",
-  "first_seen": "2026-11-25",
-  "last_seen": "2026-11-30"
- },
- {
   "id": "manual-founders-2-conf-sg-2026",
   "name": "Founders 2.0 Conference Singapore 2026",
   "url": "https://www.founders2conf.com/",
@@ -178,12 +94,12 @@
   "calendar": "Flourishing Futures | AI for Human Possibilities",
   "calendar_id": "cal-l8NkM2ubBP0jVhc",
   "cover": "https://images.lumacdn.com/uploads/t0/71145dca-5cd1-4bbd-89f3-26c7f142698f.png",
-  "guests": 52,
+  "guests": 66,
   "vendors": [],
   "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:cal-l8NkM2ubBP0jVhc",
   "kind": "luma",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-YbcwgbdhkqK0vf9",
@@ -206,7 +122,7 @@
   "source": "cal:cal-6iIeDGNQ7vK8cfx",
   "kind": "luma",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "meetup-317603324",
@@ -257,12 +173,12 @@
   "calendar": "Devin Singapore Community",
   "calendar_id": "cal-4kiNWepygKYDZJK",
   "cover": "https://images.lumacdn.com/uploads/zg/4c892f2b-fb6f-454f-b991-cfc978a75c6a.png",
-  "guests": 84,
+  "guests": 93,
   "vendors": [],
   "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:cal-4kiNWepygKYDZJK",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "meetup-314946220",
@@ -376,12 +292,12 @@
   "calendar": "The AI Collective",
   "calendar_id": "cal-E74MDlDKBaeAwXK",
   "cover": "https://images.lumacdn.com/uploads/1w/b96d75b8-f247-4e4e-a0a9-cc8b9f80f562.png",
-  "guests": 31,
+  "guests": 34,
   "vendors": [],
   "source": "cal:The AI Collective",
   "kind": "luma",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "manual-microsoft-global-agent-a-thon-2026-12-03",
@@ -436,7 +352,7 @@
   "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:cal-6iIeDGNQ7vK8cfx+cal:cal-5te4xTySvQaS7mT",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-GYrJqi6MHSaN0rH",
@@ -456,12 +372,12 @@
   "calendar": "AI Tinkerers Singapore",
   "calendar_id": "cal-RJzlehiWa4JSyuL",
   "cover": "https://images.lumacdn.com/uploads/61/d651222f-fa60-4932-8587-f398461579f7.png",
-  "guests": 220,
+  "guests": 224,
   "vendors": [],
   "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:cal-RJzlehiWa4JSyuL+cal:cal-8x55tE86VtAD07z+curated-annotations",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "note": "Confirmed by the organiser: Supabase credits are available to attendees who check in; amount and redemption terms were not stated. Checked 26 Nov 2026.",
   "credits": "Supabase credits for checked-in attendees; amount and redemption terms not stated.",
   "credits_kind": "credits",
@@ -486,8 +402,8 @@
    "Sherry Jiang",
    "Agrim Singh",
    "Gladys Yuen",
-   "Gladys Yuen",
-   "Adlin Zainal"
+   "Adlin Zainal",
+   "Claire Tupaz"
   ],
   "calendar": "SpaceXSI for Singapore",
   "calendar_id": "cal-RxMeFi4lwLGXWjK",
@@ -499,7 +415,7 @@
   "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:SpaceXAI Community+cal:SpaceXAI for Singapore",
   "kind": "luma",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "tz": "Asia/Singapore",
@@ -544,7 +460,8 @@
   "hosts": [
    "The AI Collective",
    "Harmony Abayomi",
-   "Pablo Naicker"
+   "Pablo Naicker",
+   "OLA"
   ],
   "calendar": "The AI Collective",
   "calendar_id": "cal-E74MDlDKBaeAwXK",
@@ -554,7 +471,34 @@
   "source": "cal:The AI Collective",
   "kind": "luma",
   "first_seen": "2026-11-26",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "manual-hubspot-agent-hub-2026-12-03",
+  "url": "https://events.hubspot.com/topics/47916/events/309862",
+  "name": "Unleashing Agentic Automation: HubSpot Agent Hub, Agent Builder & Modern Workflows",
+  "start": "2026-12-03T17:00:00+00:00",
+  "end": "2026-12-03T18:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": true,
+  "sg": false,
+  "venue": "Online",
+  "hosts": [
+   "HubSpot"
+  ],
+  "calendar": "HubSpot",
+  "source": "manual+curated-annotations",
+  "kind": "manual",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "vendors": [],
+  "note": "Free online event about HubSpot Agent Hub, Agent Builder and Workflow Builder, including context-aware agents using natural-language prompts, CRM data and triggers. HubSpot lists Dec 3, 11 AM-noon US Central.",
+  "fee": "Free registration stated by HubSpot.",
+  "fee_label": "Free online session",
+  "annotation_checked_at": "2026-12-02",
+  "annotation_sources": [
+   "https://events.hubspot.com/topics/47916/events/309862"
+  ]
  },
  {
   "id": "manual-codex-bootcamp-101",
@@ -599,7 +543,7 @@
   "source": "cal:Build Club",
   "kind": "luma",
   "first_seen": "2026-11-25",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "manual-onepa-buangkok-ai-metal-art-2026-12-04",
@@ -629,6 +573,33 @@
   ]
  },
  {
+  "id": "manual-onepa-prompt-plate-hougang-2026-12-04",
+  "url": "https://www.onepa.gov.sg/courses/from-prompt-to-plate-cook-and-eat-better-with-ai-ai30-c027253838",
+  "name": "From Prompt to Plate: Cook and Eat Better with AI",
+  "start": "2026-12-04T02:00:00+00:00",
+  "end": "2026-12-04T05:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Hougang CC",
+  "hosts": [
+   "OnePA"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa+curated-annotations",
+  "kind": "manual",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "vendors": [],
+  "note": "From Prompt to Plate: cook/eat better with AI. OnePA lists Dec 4, 10 AM-1 PM SGT, English and Chinese, S$10. The description says the class starts with at least 10 paid students; bring smartphone and paper. Verify availability and final checkout details with OnePA.",
+  "fee": "S$10 stated on OnePA; confirm current availability and checkout total.",
+  "fee_label": "Price and vacancies need confirmation",
+  "annotation_checked_at": "2026-12-02",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/courses/from-prompt-to-plate-cook-and-eat-better-with-ai-ai30-c027253838"
+  ]
+ },
+ {
   "id": "evt-CQEefUcdcv4pN0E",
   "url": "https://lu.ma/uc2a3lb5",
   "name": "Side Quest",
@@ -649,7 +620,7 @@
   "source": "cal:cal-6iIeDGNQ7vK8cfx",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-1mlscjz3NID6ST3",
@@ -660,7 +631,7 @@
   "tz": "Asia/Singapore",
   "virtual": false,
   "sg": true,
-  "venue": "Singtel 8George Academy, 8 George St, Singapore 049144",
+  "venue": "Singapore",
   "hosts": [
    "Arize AI",
    "Google DeepMind",
@@ -676,7 +647,7 @@
   "source": "cal:Google DeepMind+cal:cal-wjMwGmksR3Zpa83",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-KqX6PDooCleaUI3",
@@ -700,7 +671,7 @@
   "source": "cal:cal-6iIeDGNQ7vK8cfx",
   "kind": "luma",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-tQKCu5Y41ynH0KK",
@@ -728,7 +699,7 @@
   "source": "cal:The AI Collective",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-wI9llCDNjsVxhXA",
@@ -746,14 +717,14 @@
   "calendar": "SpaceXSI for Nairobi, Kenya, Africa",
   "calendar_id": "cal-pUsbylvDdkG2Bhk",
   "cover": "https://images.lumacdn.com/api-uploads/50/05cbc8a0-719c-499b-a55b-423f12a24748.png",
-  "guests": 36,
+  "guests": 58,
   "vendors": [
    "xAI / SpaceXAI"
   ],
   "source": "cal:SpaceXAI Community",
   "kind": "luma",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-YE7FBB7D17JO37t",
@@ -777,14 +748,14 @@
   "calendar": "Personal",
   "calendar_id": "cal-nKCyp2f0b6rvJUm",
   "cover": "https://images.lumacdn.com/uploads/xf/dbc9e2cb-0fb9-4bbb-8f72-d0f1cb95605d.png",
-  "guests": 450,
+  "guests": 442,
   "vendors": [
    "Google"
   ],
   "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:Google DeepMind+cal:cal-nKCyp2f0b6rvJUm",
   "kind": "luma",
   "first_seen": "2026-11-06",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "credits": "Prizes only: US$6,000 cash plus 3-month Google AI Pro subscriptions and merch for winners. No attendee credits stated.",
   "credits_kind": "perk"
  },
@@ -829,17 +800,18 @@
    "Ellen Cheng",
    "shu zhao",
    "Weng Wei",
-   "Tianyu Xu"
+   "Tianyu Xu",
+   "Five Degrees AI"
   ],
   "calendar": "AI for Beautiful Business",
   "calendar_id": "cal-EMHCKrVcLxkfZIL",
-  "cover": "https://images.lumacdn.com/uploads/dy/a70f5681-ea53-4f6b-953c-21280031e20e.png",
-  "guests": 55,
+  "cover": "https://images.lumacdn.com/uploads/fd/1519aca3-121a-464d-ba4b-a5fa3922d089.png",
+  "guests": 101,
   "vendors": [],
   "source": "cal:cal-EMHCKrVcLxkfZIL",
   "kind": "luma",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "meetup-317480811",
@@ -888,7 +860,7 @@
   "source": "cal:The AI Capitol / OpenBuilder",
   "kind": "luma",
   "first_seen": "2026-11-22",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-4wAAcirY8ptQ1Cc",
@@ -907,17 +879,18 @@
    "Raymond",
    "Jeffrey D Abbott",
    "Joyce Tay",
-   "StartupX"
+   "StartupX",
+   "Five Degrees AI"
   ],
   "calendar": "AI Salon (www.AiSalon.ai)",
   "calendar_id": "cal-xfRCBuSHDpIoEmp",
   "cover": "https://images.lumacdn.com/uploads/7j/742aacf1-13e6-4955-901f-ba4bfb70dc33.png",
-  "guests": 114,
+  "guests": 133,
   "vendors": [],
   "source": "cal:cal-UayTDXklzBt9tLe+cal:cal-xfRCBuSHDpIoEmp",
   "kind": "luma",
   "first_seen": "2026-11-11",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-vjP1GzbAMNW01HM",
@@ -941,7 +914,7 @@
   "source": "cal:The AI Collective",
   "kind": "luma",
   "first_seen": "2026-11-11",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-B1NUSYLkimArhSl",
@@ -962,13 +935,13 @@
   ],
   "calendar": "AI for Beautiful Business",
   "calendar_id": "cal-EMHCKrVcLxkfZIL",
-  "cover": "https://images.lumacdn.com/uploads/kv/64ed872b-5e98-4d53-8043-f208a7d8d16e.png",
-  "guests": 55,
+  "cover": "https://images.lumacdn.com/uploads/32/b1b2edcc-9d01-44a3-9de9-65f7e8a8bea3.png",
+  "guests": 70,
   "vendors": [],
   "source": "cal:Build Club+cal:cal-EMHCKrVcLxkfZIL",
   "kind": "luma",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-mStn3NzpkLikVTB",
@@ -988,12 +961,12 @@
   "calendar": "Personal",
   "calendar_id": "cal-7xEpna9688PSFwd",
   "cover": "https://images.lumacdn.com/uploads/sm/50fa7cf7-8f27-4b15-8b1c-3861590d099f.jpg",
-  "guests": 108,
+  "guests": 120,
   "vendors": [],
   "source": "cal:The AI Capitol / OpenBuilder+curated-annotations",
   "kind": "luma",
   "first_seen": "2026-11-25",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "note": "Organizer's current Luma listing confirms the event closes at 9:00 PM SGT (not 10:00 PM as a secondary listing says), at Singapore Management University. Free; registration requires host approval and capacity is limited to 100. Exact room shared with approved attendees. Listing says registration details, including Quests and Offers, are shared with co-host Five Degrees AI for this event and related follow-up. No event-specific attendee credits stated.",
   "annotation_checked_at": "2026-11-28",
   "annotation_sources": [
@@ -1025,7 +998,7 @@
   "source": "cal:Claude Community Events",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-yfFxfNQCG2CPk9C",
@@ -1150,12 +1123,12 @@
   "calendar": "Personal",
   "calendar_id": "cal-7xEpna9688PSFwd",
   "cover": "https://images.lumacdn.com/uploads/0i/cb7b2924-f8cd-4239-840e-424bfa8f0f17.jpg",
-  "guests": 10,
+  "guests": 13,
   "vendors": [],
   "source": "cal:The AI Capitol / OpenBuilder",
   "kind": "luma",
   "first_seen": "2026-11-22",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-Sg4JP0ERH23jdc4",
@@ -1207,14 +1180,14 @@
   "calendar": "Claude SG Community",
   "calendar_id": "cal-Dkjza6RmAxAYMWj",
   "cover": "https://images.lumacdn.com/uploads/yd/4d6ddc77-1fc5-43db-b93a-0f68ce87a821.png",
-  "guests": 284,
+  "guests": 317,
   "vendors": [
    "Anthropic"
   ],
   "source": "cal:Claude SG Community+curated-annotations",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "note": "Free to attend, but the organiser asks attendees to bring a paid Claude Pro-or-higher account and Claude Desktop installed. Certificate eligibility is limited to paid Claude subscriptions. Bring a laptop. Registration requires approval. Checked 21 Nov 2026.",
   "annotation_checked_at": "2026-11-21T20:39:00+08:00",
   "annotation_sources": [
@@ -1295,9 +1268,36 @@
   ]
  },
  {
+  "id": "manual-onepa-ai-unlocked-tampines-changkat-2026-12-10",
+  "url": "https://www.onepa.gov.sg/courses/ai-unlocked-start-your-journey-on-your-smartphone-ai30-c027250275",
+  "name": "AI Unlocked: Start Your Journey on Your Smartphone (AI30) - Tampines Changkat",
+  "start": "2026-12-10T09:00:00+00:00",
+  "end": "2026-12-10T11:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Tampines Changkat CC",
+  "hosts": [
+   "OnePA"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa+curated-annotations",
+  "kind": "manual",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "vendors": [],
+  "note": "Beginner workshop on practical smartphone AI use: questions, drafting, summaries and simple images. OnePA lists Dec 10, 5-7 PM SGT, S$10. Bring a smartphone and ensure ChatGPT access. Verify current availability and checkout details with OnePA.",
+  "fee": "S$10 stated on OnePA; confirm current availability and checkout total.",
+  "fee_label": "Price and vacancies need confirmation",
+  "annotation_checked_at": "2026-12-02",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/courses/ai-unlocked-start-your-journey-on-your-smartphone-ai30-c027250275"
+  ]
+ },
+ {
   "id": "evt-NsvUUaMGfes9Y86",
   "url": "https://lu.ma/supabase-builder-day-singapore",
-  "name": "Supabase Builder Day: Singapore × Codex Community",
+  "name": "Supabase Builder Day × Codex Community: Singapore",
   "start": "2026-12-10T10:00:00.000Z",
   "end": "2026-12-10T13:30:00.000Z",
   "tz": "Asia/Singapore",
@@ -1313,15 +1313,15 @@
   ],
   "calendar": "Supabase Community Events",
   "calendar_id": "cal-8x55tE86VtAD07z",
-  "cover": "https://images.lumacdn.com/api-uploads/o7/40afce40-3059-4ac6-8a87-d43ca063699b.png",
-  "guests": 230,
+  "cover": "https://images.lumacdn.com/api-uploads/47/34319a9a-a623-4462-bd0f-4d1c8ad74372.png",
+  "guests": 251,
   "vendors": [
    "OpenAI"
   ],
-  "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:cal-8x55tE86VtAD07z+curated-annotations",
+  "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:Codex Community Events+cal:cal-8x55tE86VtAD07z+curated-annotations",
   "kind": "luma",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "note": "In-person 90-minute build challenge at Lorong AI on Dec 10, 6:00–9:30 PM SGT per the feed. The organizer page lists the Singapore session as 6:00–7:30 PM SGT. The event-specific Luma agenda instead runs from 6:00 PM check-in through 7:00 PM welcome, 7:30 PM demos and a 9:00 PM wrap. Sources conflict on the end time; confirm with the organizer. Singapore city winners: 1st gets Meta Quest 3 512GB, US$300 Supabase credits and swag; 2nd and 3rd each get US$150 credits and swag. All city top 3 qualify for global finals; global finalists can win additional US$1,000 / $750 / $500 credits by global rank. Credits are prizes, not general attendee credits.",
   "credits": "Winner-only city prizes: 1st, Meta Quest 3 512GB + US$300 Supabase credits + swag; 2nd and 3rd, US$150 credits + swag each. Top 3 qualify for global finals, where the top global ranks can win additional $1,000 / $750 / $500 credits. No general attendee credits stated.",
   "credits_kind": "perk",
@@ -1423,7 +1423,7 @@
   "source": "cal:The AI Capitol / OpenBuilder",
   "kind": "luma",
   "first_seen": "2026-11-24",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-S98lv9sCenF6SQw",
@@ -1448,7 +1448,7 @@
   "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:cal-yfUZBdi8vMdBfAT",
   "kind": "luma",
   "first_seen": "2026-11-26",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "manual-aigc-singapore-2026",
@@ -1504,6 +1504,60 @@
   ]
  },
  {
+  "id": "manual-onepa-ai-unlocked-changi-simei-2026-12-12",
+  "url": "https://www.onepa.gov.sg/courses/ai-unlocked-start-your-journey-on-your-smartphone-ai30-c027248519",
+  "name": "AI Unlocked: Start Your Journey on Your Smartphone (AI30) - Changi Simei",
+  "start": "2026-12-12T06:00:00+00:00",
+  "end": "2026-12-12T09:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Changi Simei CC",
+  "hosts": [
+   "OnePA"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa+curated-annotations",
+  "kind": "manual",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "vendors": [],
+  "note": "Beginner smartphone AI workshop covering questions, drafting, summaries, simple images and everyday tasks. OnePA lists Dec 12, 2-5 PM SGT, S$10. Bring a smartphone and ensure ChatGPT access. Verify current availability and checkout details with OnePA.",
+  "fee": "S$10 stated on OnePA; confirm current availability and checkout total.",
+  "fee_label": "Price and vacancies need confirmation",
+  "annotation_checked_at": "2026-12-02",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/courses/ai-unlocked-start-your-journey-on-your-smartphone-ai30-c027248519"
+  ]
+ },
+ {
+  "id": "manual-yai-build-agent-safely-2026-12-12",
+  "url": "https://yai.sg/taster/build-an-ai-agent-safely/",
+  "name": "Build an AI agent safely - YAI free AI taster session",
+  "start": "2026-12-12T08:00:00+00:00",
+  "end": "2026-12-12T08:45:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": true,
+  "sg": false,
+  "venue": "Online",
+  "hosts": [
+   "YAI Singapore"
+  ],
+  "calendar": "YAI Singapore",
+  "source": "manual+curated-annotations",
+  "kind": "manual",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "vendors": [],
+  "note": "Free online 45-minute YAI taster on setting agent spending caps, limiting models and estimating run costs. Organizer lists Dec 12, 4-4:45 PM SGT, for university division ages 18-24 only, with a Prune Campus Ambassador and Prune team. Optional session; not the paid hackathon registration. Free seat signup provides joining details.",
+  "fee": "Free online taster session; university division ages 18-24 only.",
+  "fee_label": "Free online session",
+  "annotation_checked_at": "2026-12-02",
+  "annotation_sources": [
+   "https://yai.sg/taster/build-an-ai-agent-safely/"
+  ]
+ },
+ {
   "id": "manual-yai-ai-agent-safely-taster-2026-12-12",
   "url": "https://www.eventbrite.com/e/build-an-ai-agent-safely-taster-session-not-yai-registration-tickets-2005067759644",
   "name": "Build an AI agent safely: Taster session (not YAI registration)",
@@ -1550,6 +1604,33 @@
   "last_seen": "2026-11-27"
  },
  {
+  "id": "manual-onepa-ai-unlocked-tampines-central-2026-12-13",
+  "url": "https://www.onepa.gov.sg/courses/ai-unlocked-start-your-journey-on-your-smartphone-ai30-c027251519",
+  "name": "AI Unlocked: Start Your Journey on Your Smartphone (AI30) - Tampines Central",
+  "start": "2026-12-13T07:30:00+00:00",
+  "end": "2026-12-13T10:30:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Tampines Central CC",
+  "hosts": [
+   "OnePA"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa+curated-annotations",
+  "kind": "manual",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "vendors": [],
+  "note": "Beginner smartphone AI workshop on everyday tasks. OnePA lists Dec 13, 3:30-6:30 PM SGT, S$10. Class requires at least five students; bring a device with internet access. The course notes no refund after fees are paid for the specified 50+ audience and cancellation/postponement notices only. Verify current availability and checkout details with OnePA.",
+  "fee": "S$10 stated on OnePA; class minimum applies; verify current availability and checkout total.",
+  "fee_label": "Price and vacancies need confirmation",
+  "annotation_checked_at": "2026-12-02",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/courses/ai-unlocked-start-your-journey-on-your-smartphone-ai30-c027251519"
+  ]
+ },
+ {
   "id": "evt-gTbeprq8kAXNmCx",
   "url": "https://lu.ma/aic-kc-roundtable30",
   "name": "AI Roundtable #30: What Actually Worked: The Most Useful AI Use Cases of 2026 (w/ The AI Collective Kansas City & Voyage Consulting Group)",
@@ -1574,7 +1655,7 @@
   "source": "cal:The AI Collective",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "manual-aicd-agents-mcp-2026-12-15",
@@ -1622,14 +1703,14 @@
   "calendar": "Personal",
   "calendar_id": "cal-7xEpna9688PSFwd",
   "cover": "https://images.lumacdn.com/uploads/ai/41579743-d3a2-49a7-8f32-570e9ad790e2.jpg",
-  "guests": 458,
+  "guests": 481,
   "vendors": [
    "AWS"
   ],
   "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:The AI Capitol / OpenBuilder",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "meetup-nhcqrtyjcqbvb",
@@ -1655,6 +1736,33 @@
   "last_seen": "2026-10-10"
  },
  {
+  "id": "manual-onepa-prompt-plate-tampines-changkat-2026-12-17",
+  "url": "https://www.onepa.gov.sg/courses/from-prompt-to-plate-cook-and-eat-better-with-ai-ai30-c027250300",
+  "name": "From Prompt to Plate: Cook and Eat Better with AI - Tampines Changkat",
+  "start": "2026-12-17T09:00:00+00:00",
+  "end": "2026-12-17T11:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Tampines Changkat CC",
+  "hosts": [
+   "OnePA"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa+curated-annotations",
+  "kind": "manual",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "vendors": [],
+  "note": "Beginner AI workshop on meal plans, recipes based on ingredients, healthier alternatives, shopping lists and reducing food waste. OnePA lists Dec 17, 5-7 PM SGT, S$10. Ensure ChatGPT access. Verify current availability and checkout details with OnePA.",
+  "fee": "S$10 stated on OnePA; confirm current availability and checkout total.",
+  "fee_label": "Price and vacancies need confirmation",
+  "annotation_checked_at": "2026-12-02",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/courses/from-prompt-to-plate-cook-and-eat-better-with-ai-ai30-c027250300"
+  ]
+ },
+ {
   "id": "evt-4yxFFf4TJnKZMeD",
   "url": "https://lu.ma/aiaudit",
   "name": "AI and Audit: Prospects, Risks and What Comes Next",
@@ -1678,7 +1786,7 @@
   "source": "cal:The AI Collective",
   "kind": "luma",
   "first_seen": "2026-11-30",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "manual-codex-bootcamp-301",
@@ -1751,12 +1859,12 @@
   "calendar": "SuperNerds Club",
   "calendar_id": "cal-shGsiOpMZsOFocO",
   "cover": "https://images.lumacdn.com/uploads/59/fc1778c1-c302-4151-bbc3-28edcb30ffb2.png",
-  "guests": 4,
+  "guests": 8,
   "vendors": [],
   "source": "cal:cal-shGsiOpMZsOFocO+curated-annotations",
   "kind": "luma",
   "first_seen": "2026-11-21",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "note": "AI-themed social trivia and dinner, not a technical workshop. Winner-only gadget prize.",
   "fee": "Early bird S$35 until 1 Dec; standard S$50. Non-refundable, transferable. Dinner and a drink included. Checked 21 Nov 2026.",
   "fee_label": "Paid event",
@@ -1781,14 +1889,14 @@
   "calendar": "AI Builders",
   "calendar_id": "cal-PKazQdrRmpFJSXz",
   "cover": "https://images.lumacdn.com/uploads/ug/c387a802-59fd-4b2d-8c01-0b394235f520.png",
-  "guests": 71,
+  "guests": 84,
   "vendors": [
    "Base44"
   ],
   "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:AI Builders",
   "kind": "luma",
   "first_seen": "2026-11-06",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "manual-touro-ai-agents-workshop-2026-12-18",
@@ -1867,7 +1975,7 @@
   "calendar": "AI Builders",
   "calendar_id": "cal-PKazQdrRmpFJSXz",
   "cover": "https://images.lumacdn.com/uploads/wu/77f88aee-5514-4f2f-a3ae-9d5b945d106a.png",
-  "guests": 204,
+  "guests": 212,
   "vendors": [
    "Qwen / Alibaba",
    "Daytona",
@@ -1876,7 +1984,7 @@
   "source": "luma-sg-feed+luma-category:cat-ai+luma-category:cat-tech+cal:AI Builders+curated-annotations",
   "kind": "luma",
   "first_seen": "2026-11-06",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "note": "Official event page confirms all participants receive Daytona and Nosana credits for use during the hackathon; winning teams share additional sponsor-credit prizes, amounts not stated. Checked 27 Nov 2026.",
   "credits": "All participants receive Daytona and Nosana credits to build with during the hackathon; winning teams share additional sponsor-credit prizes, amounts not stated. Rechecked 27 Nov 2026.",
   "credits_kind": "credits",
@@ -1960,6 +2068,87 @@
   "note": "Two live sessions, Dec 20 and 21, 9:00-11:00 PM SGT each. Copilot in Excel and Microsoft apps, Copilot Cowork, Copilot Studio agents. Recordings and templates included. The page does not state a price. No credits."
  },
  {
+  "id": "manual-onepa-ai-unlocked-tampines-west-2026-12-22",
+  "url": "https://www.onepa.gov.sg/courses/ai-unlocked-start-your-journey-on-your-smartphone-ai30-c027257849",
+  "name": "AI Unlocked: Start Your Journey on Your Smartphone (AI30) - Tampines West",
+  "start": "2026-12-22T02:00:00+00:00",
+  "end": "2026-12-22T05:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Tampines West CC",
+  "hosts": [
+   "OnePA"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa+curated-annotations",
+  "kind": "manual",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "vendors": [],
+  "note": "Beginner smartphone AI workshop covering everyday practical use. OnePA lists Dec 22, 10 AM-1 PM SGT, S$10. Ensure ChatGPT access and bring a smartphone. Verify current availability and checkout details with OnePA.",
+  "fee": "S$10 stated on OnePA; confirm current availability and checkout total.",
+  "fee_label": "Price and vacancies need confirmation",
+  "annotation_checked_at": "2026-12-02",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/courses/ai-unlocked-start-your-journey-on-your-smartphone-ai30-c027257849"
+  ]
+ },
+ {
+  "id": "manual-onepa-ai-unlocked-tampines-west-chinese-2026-12-22",
+  "url": "https://www.onepa.gov.sg/courses/ai-unlocked-start-your-journey-on-your-smartphone-chinese-ai30-c027255601",
+  "name": "AI Unlocked: Start Your Journey on Your Smartphone (Chinese) (AI30) - Tampines West",
+  "start": "2026-12-22T06:00:00+00:00",
+  "end": "2026-12-22T09:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Tampines West CC",
+  "hosts": [
+   "OnePA"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa+curated-annotations",
+  "kind": "manual",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "vendors": [],
+  "note": "Mandarin beginner smartphone AI workshop on everyday practical use. OnePA lists Dec 22, 2-5 PM SGT, S$10. Ensure ChatGPT access and bring a smartphone. Verify current availability and checkout details with OnePA.",
+  "fee": "S$10 stated on OnePA; confirm current availability and checkout total.",
+  "fee_label": "Price and vacancies need confirmation",
+  "annotation_checked_at": "2026-12-02",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/courses/ai-unlocked-start-your-journey-on-your-smartphone-chinese-ai30-c027255601"
+  ]
+ },
+ {
+  "id": "manual-onepa-ai-made-simple-one-punggol-2026-12-23",
+  "url": "https://www.onepa.gov.sg/courses/ai-made-simple-everyday-digital-life-skills-ai30-c027253675",
+  "name": "AI Made Simple: Everyday Digital Life Skills (AI30) - One Punggol",
+  "start": "2026-12-23T02:00:00+00:00",
+  "end": "2026-12-23T05:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "One Punggol CC",
+  "hosts": [
+   "OnePA"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa+curated-annotations",
+  "kind": "manual",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "vendors": [],
+  "note": "Beginner generative-AI workshop on everyday communication, translation, search, travel planning and personal organisation, with privacy and reliability basics. OnePA lists Dec 23, 10 AM-1 PM SGT, S$10. First-come, first-served; cancellation before class carries a 20% administrative fee, and the course fee is non-transferable. Verify current availability and checkout details with OnePA.",
+  "fee": "S$10 stated on OnePA; cancellation policy includes a 20% admin fee before class.",
+  "fee_label": "Price and vacancies need confirmation",
+  "annotation_checked_at": "2026-12-02",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/courses/ai-made-simple-everyday-digital-life-skills-ai30-c027253675"
+  ]
+ },
+ {
   "id": "meetup-316597411",
   "name": "AIDataTech Connect: Global Virtual Networking Event for AI, Data & Tech Pros",
   "url": "https://www.meetup.com/ac-sin/events/316597411/",
@@ -2010,6 +2199,33 @@
   ]
  },
  {
+  "id": "manual-onepa-prompt-plate-radin-mas-2026-12-27",
+  "url": "https://www.onepa.gov.sg/courses/from-prompt-to-plate-cook-and-eat-better-with-ai-ai30-c027248418",
+  "name": "From Prompt to Plate: Cook and Eat Better with AI - Radin Mas",
+  "start": "2026-12-27T06:00:00+00:00",
+  "end": "2026-12-27T09:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Radin Mas CC",
+  "hosts": [
+   "OnePA"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa+curated-annotations",
+  "kind": "manual",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "vendors": [],
+  "note": "Beginner workshop on using AI for meal plans, recipe suggestions, healthier alternatives and shopping lists. OnePA lists Dec 27, 2-5 PM SGT, S$10. Bring an internet-connected smartphone; the remarks mention Gemini access. Verify current availability and checkout details with OnePA.",
+  "fee": "S$10 stated on OnePA; confirm current availability and checkout total.",
+  "fee_label": "Price and vacancies need confirmation",
+  "annotation_checked_at": "2026-12-02",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/courses/from-prompt-to-plate-cook-and-eat-better-with-ai-ai30-c027248418"
+  ]
+ },
+ {
   "id": "evt-KWsmsMOjrSd8VrF",
   "url": "https://lu.ma/aibuilders2027",
   "name": "Singapore AI Builders New Year Count Down Party",
@@ -2026,12 +2242,12 @@
   "calendar": "AI Builders",
   "calendar_id": "cal-PKazQdrRmpFJSXz",
   "cover": "https://images.lumacdn.com/uploads/99/1fcbe214-5be1-4373-8c77-b6fffc19a3bc.png",
-  "guests": 118,
+  "guests": 120,
   "vendors": [],
   "source": "cal:AI Builders",
   "kind": "luma",
   "first_seen": "2026-11-06",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "meetup-317591944",
@@ -2057,6 +2273,33 @@
   "last_seen": "2026-11-26"
  },
  {
+  "id": "manual-onepa-ai-unlocked-serangoon-2027-01-10",
+  "url": "https://www.onepa.gov.sg/courses/ai-unlocked-start-your-journey-on-your-smartphone-ai30-c027253258",
+  "name": "AI Unlocked: Start Your Journey on Your Smartphone (AI30) - The Serangoon",
+  "start": "2027-01-10T06:00:00+00:00",
+  "end": "2027-01-10T09:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "The Serangoon CC",
+  "hosts": [
+   "OnePA"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa+curated-annotations",
+  "kind": "manual",
+  "first_seen": "2026-12-02",
+  "last_seen": "2026-12-02",
+  "vendors": [],
+  "note": "Beginner smartphone AI workshop on everyday tasks. OnePA lists Jan 10, 2-5 PM SGT, S$10. Bring a smartphone and ensure access to ChatGPT or Gemini; class requires at least ten students. Verify current availability and checkout details with OnePA.",
+  "fee": "S$10 stated on OnePA; class minimum applies; verify current availability and checkout total.",
+  "fee_label": "Price and vacancies need confirmation",
+  "annotation_checked_at": "2026-12-02",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/courses/ai-unlocked-start-your-journey-on-your-smartphone-ai30-c027253258"
+  ]
+ },
+ {
   "id": "evt-Qt4NZ8sfCB8UD48",
   "url": "https://lu.ma/Qoderhack",
   "name": "Qoder Beyond Coding AI Hackathon",
@@ -2067,17 +2310,19 @@
   "sg": true,
   "venue": "Singapore",
   "hosts": [
-   "AI Builders"
+   "AI Builders",
+   "Qoder",
+   "Christian Hu"
   ],
   "calendar": "AI Builders",
   "calendar_id": "cal-PKazQdrRmpFJSXz",
   "cover": "https://images.lumacdn.com/uploads/tv/fa3f965c-5c2b-4a08-bf06-df4aeff6ef99.png",
-  "guests": 162,
+  "guests": 179,
   "vendors": [],
   "source": "cal:AI Builders",
   "kind": "luma",
   "first_seen": "2026-11-11",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-jxRZH7v0HmRpHZB",
@@ -2100,7 +2345,7 @@
   "source": "cal:SG AI & Robotics Demo Nights",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-WIRvMehdsoldyhf",
@@ -2127,7 +2372,7 @@
   "source": "cal:The AI Capitol / OpenBuilder",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-YzFmj97zacuCL29",
@@ -2152,7 +2397,7 @@
   "source": "cal:AI Builders+curated-annotations",
   "kind": "luma",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "note": "Free, host approval required. In-person AI builder session in Singapore; exact location is disclosed after registration. Agenda lists 7 PM opening and 10 PM wrap but does not state a calendar date/time zone in the retrieved listing; retained feed schedule is Jan 14 7–10 PM SGT. Snacks/drinks provided. No attendee credits stated.",
   "annotation_checked_at": "2026-11-29",
   "annotation_sources": [
@@ -2205,7 +2450,7 @@
   "source": "cal:AI Builders+curated-annotations",
   "kind": "luma",
   "first_seen": "2026-11-28",
-  "last_seen": "2026-11-30",
+  "last_seen": "2026-12-01",
   "note": "Free registration is subject to host approval. Organizers say participants receive credits for the full Oxylabs stack (Proxies, Web Unblocker, Web Scraper API, Agent Browser, Video Data); amount/eligibility details not stated. Event is a one-day AI-agent web-data hackathon at NUS; credit distribution at 2:50–3:00 PM SGT.",
   "credits": "Participants receive credits for the Oxylabs stack (Proxies, Web Unblocker, Web Scraper API, Agent Browser and Video Data); amounts and exact terms not stated. Organizer schedule includes credit distribution.",
   "credits_kind": "credits",
@@ -2213,6 +2458,31 @@
   "annotation_sources": [
    "https://luma.com/oxylabssg"
   ]
+ },
+ {
+  "id": "evt-9FNxAmOoUIBZqyI",
+  "url": "https://lu.ma/daytona0117",
+  "name": "Daytona HackSprint Singapore - New Year Hack",
+  "start": "2027-01-17T06:00:00.000Z",
+  "end": "2027-01-17T10:00:00.000Z",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Singapore",
+  "hosts": [
+   "AI Builders"
+  ],
+  "calendar": "AI Builders",
+  "calendar_id": "cal-PKazQdrRmpFJSXz",
+  "cover": "https://images.lumacdn.com/uploads/kb/47b47191-f594-4767-a943-9676db46795e.png",
+  "guests": 0,
+  "vendors": [
+   "Daytona"
+  ],
+  "source": "cal:AI Builders",
+  "kind": "luma",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
  },
  {
   "id": "meetup-317517539",
@@ -2266,6 +2536,52 @@
   "last_seen": "2026-11-20"
  },
  {
+  "id": "evt-NZsOHbTSYk6Fz3D",
+  "url": "https://lu.ma/nsm9gavz",
+  "name": "METIS: Ready-to-Integrate Agentic Evals",
+  "start": "2027-01-29T06:00:00.000Z",
+  "end": "2027-01-29T09:00:00.000Z",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Lorong AI @ One-North, 69 Ayer Rajah Cres., Singapore 139961",
+  "hosts": [
+   "Lorong AI"
+  ],
+  "calendar": "Lorong AI",
+  "calendar_id": "cal-6iIeDGNQ7vK8cfx",
+  "cover": "https://images.lumacdn.com/gallery-images/yl/35c06a9f-fe5b-4598-93de-bdde26f03157",
+  "guests": 0,
+  "vendors": [],
+  "source": "cal:cal-6iIeDGNQ7vK8cfx",
+  "kind": "luma",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "meetup-317661784",
+  "name": "Feb 9 - MCP, Agents and Skills Meetup",
+  "url": "https://www.meetup.com/singapore-computer-vision-meetup/events/317661784/",
+  "start": "2027-02-10T01:00:00+08:00",
+  "end": "2027-02-10T03:00:00+08:00",
+  "tz": "Asia/Singapore",
+  "virtual": true,
+  "sg": false,
+  "venue": "Online",
+  "hosts": [
+   "Singapore AI, Machine Learning and Computer Vision Meetup"
+  ],
+  "calendar": "Singapore AI, Machine Learning and Computer Vision Meetup",
+  "calendar_id": null,
+  "cover": null,
+  "guests": null,
+  "vendors": [],
+  "source": "meetup:singapore-computer-vision-meetup",
+  "kind": "meetup",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
   "id": "meetup-317518741",
   "name": "Feb 10 - Physical AI Meetup: Robot Brains and Models",
   "url": "https://www.meetup.com/singapore-computer-vision-meetup/events/317518741/",
@@ -2309,7 +2625,32 @@
   "source": "cal:SG AI & Robotics Demo Nights",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
+ },
+ {
+  "id": "meetup-317649802",
+  "name": "Feb 24 - Physical AI Meetup: Robotic Data Collection",
+  "url": "https://www.meetup.com/singapore-computer-vision-meetup/events/317649802/",
+  "start": "2027-02-25T01:00:00+08:00",
+  "end": "2027-02-25T03:00:00+08:00",
+  "tz": "Asia/Singapore",
+  "virtual": true,
+  "sg": false,
+  "venue": "Online",
+  "hosts": [
+   "Singapore AI, Machine Learning and Computer Vision Meetup"
+  ],
+  "calendar": "Singapore AI, Machine Learning and Computer Vision Meetup",
+  "calendar_id": null,
+  "cover": null,
+  "guests": null,
+  "vendors": [
+   "NVIDIA"
+  ],
+  "source": "meetup:singapore-computer-vision-meetup",
+  "kind": "meetup",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
  },
  {
   "id": "meetup-317571083",
@@ -2355,7 +2696,7 @@
   "source": "cal:SG AI & Robotics Demo Nights",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "meetup-317554653",
@@ -2381,6 +2722,31 @@
   "last_seen": "2026-11-23"
  },
  {
+  "id": "meetup-317661518",
+  "name": "March 11 - MCP, Agents and Skills Meetup",
+  "url": "https://www.meetup.com/singapore-computer-vision-meetup/events/317661518/",
+  "start": "2027-03-12T01:00:00+08:00",
+  "end": "2027-03-12T03:00:00+08:00",
+  "tz": "Asia/Singapore",
+  "virtual": true,
+  "sg": false,
+  "venue": "Online",
+  "hosts": [
+   "Singapore AI, Machine Learning and Computer Vision Meetup"
+  ],
+  "calendar": "Singapore AI, Machine Learning and Computer Vision Meetup",
+  "calendar_id": null,
+  "cover": null,
+  "guests": null,
+  "vendors": [
+   "Anthropic"
+  ],
+  "source": "meetup:singapore-computer-vision-meetup",
+  "kind": "meetup",
+  "first_seen": "2026-12-01",
+  "last_seen": "2026-12-01"
+ },
+ {
   "id": "evt-66NLLODAPVMrifO",
   "url": "https://lu.ma/z3egx91u",
   "name": "Singapore AI & Robotics Demo Night (Apr 2027)",
@@ -2401,7 +2767,7 @@
   "source": "cal:SG AI & Robotics Demo Nights",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-9v2BxrWAe2SIU2y",
@@ -2424,7 +2790,7 @@
   "source": "cal:SG AI & Robotics Demo Nights",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-odc6wIGky3uSmtO",
@@ -2447,7 +2813,7 @@
   "source": "cal:SG AI & Robotics Demo Nights",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-zEpinxr5F2XFcIt",
@@ -2470,7 +2836,7 @@
   "source": "cal:SG AI & Robotics Demo Nights",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-cVkLIyXVLqQHwYF",
@@ -2493,7 +2859,7 @@
   "source": "cal:SG AI & Robotics Demo Nights",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-viJFRs4ZSvn6Qww",
@@ -2516,7 +2882,7 @@
   "source": "cal:SG AI & Robotics Demo Nights",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-JPdghnvaPZqU1c2",
@@ -2539,7 +2905,7 @@
   "source": "cal:SG AI & Robotics Demo Nights",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-JK9h7oisfBMIO8U",
@@ -2562,7 +2928,7 @@
   "source": "cal:SG AI & Robotics Demo Nights",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  },
  {
   "id": "evt-AYz7JXkBkECswpi",
@@ -2585,6 +2951,6 @@
   "source": "cal:SG AI & Robotics Demo Nights",
   "kind": "luma",
   "first_seen": "2026-11-20",
-  "last_seen": "2026-11-30"
+  "last_seen": "2026-12-01"
  }
 ]
