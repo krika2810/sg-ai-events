@@ -3213,5 +3213,127 @@
   "annotation_sources": [
    "https://events.hubspot.com/topics/47916/events/309862"
   ]
+ },
+ {
+  "id": "manual-onepa-yuhua-safe-genai-2026-12-05",
+  "url": "https://www.onepa.gov.sg/events/safe-and-smart-in-the-age-of-generative-ai-part-1-68534408",
+  "name": "Safe and Smart in the Age of Generative AI (Part 1) - Yuhua",
+  "start": "2026-12-05T02:30:00+00:00",
+  "end": "2026-12-05T04:30:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Yuhua CC MPH, Boon Lay Way, Singapore",
+  "hosts": [
+   "Yuhua Digital for Life Digital Club"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa",
+  "kind": "manual",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03",
+  "vendors": [],
+  "note": "Beginner workshop on generative AI basics, online safety, risks and spotting false information. OnePA lists Dec 5, 10:30 AM-12:30 PM SGT; registration closes Dec 4. Eligibility is limited to residents of Yuhua. Current vacancies and price require OnePA login; checkout fees or discounts may apply.",
+  "fee": "Price and availability not visible without OnePA login; additional fees or discounts may apply at checkout.",
+  "fee_label": "Price and vacancies not visible without login",
+  "annotation_checked_at": "2026-12-03",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/events/safe-and-smart-in-the-age-of-generative-ai-part-1-68534408"
+  ]
+ },
+ {
+  "id": "manual-onepa-ai-made-simple-geylang-west-2026-12-15",
+  "url": "https://www.onepa.gov.sg/courses/ai-made-simple-everyday-digital-life-skills-ai30-c027257896",
+  "name": "AI Made Simple: Everyday Digital Life Skills (AI30) - Geylang West",
+  "start": "2026-12-15T06:00:00+00:00",
+  "end": "2026-12-15T09:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Geylang West CC",
+  "hosts": [
+   "Geylang West CC"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa",
+  "kind": "manual",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03",
+  "vendors": [],
+  "note": "Beginner course on using generative AI safely for everyday activities, including communication, translation, search, travel planning and personal organisation. OnePA lists Dec 15, 2-5 PM SGT, at S$10. No prior AI knowledge is required. Verify current vacancies and checkout total with OnePA.",
+  "fee": "S$10 listed; verify current availability and checkout total with OnePA.",
+  "fee_label": "Price and vacancies need confirmation",
+  "annotation_checked_at": "2026-12-03",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/courses/ai-made-simple-everyday-digital-life-skills-ai30-c027257896"
+  ]
+ },
+ {
+  "id": "manual-onepa-dream-build-tampines-north-2026-12-15",
+  "url": "https://www.onepa.gov.sg/courses/dream-it-build-it-ai-for-home-businesses-and-passion-projects-ai30-c027255651",
+  "name": "Dream It, Build It: AI for Home Businesses and Passion Projects (AI30) - Tampines North",
+  "start": "2026-12-15T02:00:00+00:00",
+  "end": "2026-12-15T05:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Tampines North CC",
+  "hosts": [
+   "Tampines North CC"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa",
+  "kind": "manual",
+  "first_seen": "2026-12-03",
+  "last_seen": "2026-12-03",
+  "vendors": [
+   "Google"
+  ],
+  "note": "Beginner hands-on course on using AI for market research, idea validation, content, branding, customer communication and business planning. OnePA lists Dec 15, 10 AM-1 PM SGT. Remarks describe a 70% discount, with S$3 deducted at checkout so the listed payable amount is S$7; a minimum of 10 participants is required for the class to proceed. Verify current availability and checkout total with OnePA.",
+  "fee": "S$7 after the stated S$3 discount; minimum 10 participants required. Verify current checkout total with OnePA.",
+  "fee_label": "Discounted course fee, minimum class size applies",
+  "annotation_checked_at": "2026-12-03",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/courses/dream-it-build-it-ai-for-home-businesses-and-passion-projects-ai30-c027255651"
+  ]
+ },
+ {
+  "id": "evt-dq84aBjlxAHFDH3",
+  "url": "https://lu.ma/8lkh4gy4",
+  "name": "Physical AI Hackathon by Hebbian Robotics & OpenAI",
+  "note": "In-person, one-day physical-AI hackathon at Lorong AI on Dec 20. Teams must have exactly four members; participants must be 18 or older and registration requires host approval. Organizer says sign-up closes Dec 13 and all participants receive US$100 OpenAI API credits plus US$100 Codex credits. Winner credits and ChatGPT Pro subscriptions are separate prizes; see the credits details. Capacity is 80; meals and coffee are provided.",
+  "credits": "All participants receive US$100 OpenAI API credits and US$100 Codex credits. Separate winner prizes: US$20,000 / US$8,000 / US$2,000 in OpenAI credits for 1st/2nd/3rd; top three teams get six months of ChatGPT Pro, other finalists three months.",
+  "credits_kind": "credits",
+  "annotation_checked_at": "2026-12-03",
+  "annotation_sources": [
+   "https://lu.ma/8lkh4gy4"
+  ]
+ },
+ {
+  "url": "https://lu.ma/1aickzxg",
+  "note": "Free, in-person hands-on workshop by LangChain at Lorong AI on building reliable agents with filesystem-based context management, persistent memory, sandboxes, subagents and guardrail patterns. Bring a laptop. Registration requires host approval; current availability is not established. No attendee credits or perks stated on the organizer page.",
+  "annotation_checked_at": "2026-12-03",
+  "annotation_sources": [
+   "https://lu.ma/1aickzxg"
+  ],
+  "id": "evt-FXGXBHlIpjoCqRZ"
+ },
+ {
+  "url": "https://lu.ma/crij0haa",
+  "note": "Free, in-person Singapore Embodied AI Colloquium talk at Lorong AI on robotic foundation models, with Physical Intelligence co-founder Quan Vuong. Registration requires host approval; current availability is not established. No attendee credits or perks stated on the organizer page.",
+  "annotation_checked_at": "2026-12-03",
+  "annotation_sources": [
+   "https://lu.ma/crij0haa"
+  ],
+  "id": "evt-j9x3uKHHPWXHRa1"
+ },
+ {
+  "url": "https://sginnovate.com/event/div0-aisq-workshop-builders-christmas-special",
+  "note": "Hands-on AI security workshop on setting boundaries and controls around an AI agent, with setup instructions for an AI tool and coding agents. SGInnovate lists Dec 22, 6:30-9:30 PM SGT, at SCCCI. The page gives agenda and partners but no price or registration requirements in the retrieved details; verify the organizer page for current booking terms. No attendee credits or prizes stated.",
+  "annotation_checked_at": "2026-12-03",
+  "annotation_sources": [
+   "https://sginnovate.com/event/div0-aisq-workshop-builders-christmas-special"
+  ],
+  "id": "sginnovate-div0-aisq-workshop-builders-christmas-special"
  }
 ]
