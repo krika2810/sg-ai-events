@@ -2353,14 +2353,14 @@
  {
   "id": "evt-NsvUUaMGfes9Y86",
   "url": "https://luma.com/supabase-builder-day-singapore",
-  "note": "In-person 90-minute build challenge at Lorong AI on Dec 10, 6:00–9:30 PM SGT per the feed. The organizer page lists the Singapore session as 6:00–7:30 PM SGT. The event-specific Luma agenda instead runs from 6:00 PM check-in through 7:00 PM welcome, 7:30 PM demos and a 9:00 PM wrap. Sources conflict on the end time; confirm with the organizer. Singapore city winners: 1st gets Meta Quest 3 512GB, US$300 Supabase credits and swag; 2nd and 3rd each get US$150 credits and swag. All city top 3 qualify for global finals; global finalists can win additional US$1,000 / $750 / $500 credits by global rank. Credits are prizes, not general attendee credits.",
-  "annotation_checked_at": "2026-11-29",
+  "note": "In-person event at Lorong AI on Dec 10; the full Singapore programme is listed as 6:00–9:30 PM SGT by both the event-specific Luma page and Supabase's Builder Day page. Agenda: 6 PM check-in/dinner, 7 PM welcome, 7:30 PM buildathon and demos, 9 PM winner announcements/wrap-up. The build-and-vote challenge is 90 minutes (7:30–9 PM); this is distinct from the full event programme. A previous Singapore time entry of 6:00–7:30 PM does not fit the current full agenda, so retained as an outdated/conflicting time rather than treating it as event end. General participants receive US$100 Codex credits and US$50 OpenAI API credits; these are separate from winner-only Supabase credit prizes. Singapore city: 1st, Meta Quest 3 512GB + US$300 Supabase credits + swag; 2nd/3rd, US$150 Supabase credits + swag each. Top 3 enter global finals with additional winner-only prizes.",
+  "annotation_checked_at": "2026-12-04",
   "annotation_sources": [
    "https://luma.com/supabase-builder-day-singapore",
    "https://supabase.com/builderday"
   ],
-  "credits": "Winner-only city prizes: 1st, Meta Quest 3 512GB + US$300 Supabase credits + swag; 2nd and 3rd, US$150 credits + swag each. Top 3 qualify for global finals, where the top global ranks can win additional $1,000 / $750 / $500 credits. No general attendee credits stated.",
-  "credits_kind": "perk",
+  "credits": "All participants: US$100 Codex credits + US$50 OpenAI API credits. Separate winner-only prizes: Singapore 1st gets Meta Quest 3 512GB + US$300 Supabase credits + swag; 2nd/3rd get US$150 Supabase credits + swag each. Global final prizes include $1,000 / $750 / $500 Supabase credits for global 1st / 2nd / 3rd, with hardware.",
+  "credits_kind": "credits",
   "start": "2026-12-10T10:00:00.000Z",
   "end": "2026-12-10T13:30:00.000Z",
   "tz": "Asia/Singapore",
