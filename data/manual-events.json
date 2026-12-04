@@ -2704,22 +2704,22 @@
   "tz": "Asia/Singapore",
   "virtual": false,
   "sg": true,
-  "venue": "Tampines Changkat CC, Activity Rooms 1 & 2, Level 3, Singapore 529453",
+  "venue": "Tampines Changkat CC, Activity Rooms 1 & 2, Singapore 529453",
   "hosts": [
    "Tampines Changkat CC"
   ],
   "calendar": "OnePA",
   "source": "onepa",
   "kind": "manual",
-  "first_seen": "2026-12-01",
-  "last_seen": "2026-12-01",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
   "vendors": [
    "Google"
   ],
-  "note": "Parent-and-child workshop using Google Storybook to create illustrated stories with AI. OnePA lists Dec 19, 10 AM-noon SGT; registration closes Dec 19. Audience is parents and children. Vacancies and ticket pricing require OnePA login; additional fees or discounts may apply at checkout.",
-  "fee": "Price unknown; OnePA login required for vacancy and ticket pricing. Additional fees or discounts may apply at checkout.",
+  "note": "Parent-and-child workshop using Google Storybook to create illustrated stories with AI. OnePA lists Dec 19, 10 AM-noon SGT at Tampines Changkat CC; target audience is parents and children. Registration closes Dec 19; current vacancies and pricing require OnePA login, and checkout fees or discounts may apply.",
+  "fee": "Price and vacancies not visible without OnePA login; additional fees or discounts may apply at checkout.",
   "fee_label": "Price and vacancies not visible without login",
-  "annotation_checked_at": "2026-12-01",
+  "annotation_checked_at": "2026-12-05",
   "annotation_sources": [
    "https://www.onepa.gov.sg/events/ai-workshop-for-parents-children-december-2026-74465868"
   ]
@@ -2738,15 +2738,17 @@
    "Jade Dew RN"
   ],
   "calendar": "OnePA",
-  "source": "onepa",
+  "source": "onepa+curated-annotations",
   "kind": "manual",
   "first_seen": "2026-12-01",
   "last_seen": "2026-12-01",
-  "vendors": [],
+  "vendors": [
+   "OpenAI"
+  ],
   "note": "Hands-on workshop combines Canva basics with ChatGPT for creative design and practical use. OnePA lists Dec 19, 3-5 PM SGT; bring a laptop, phones are not allowed. Registration closes Dec 19; price and vacancies require OnePA login. Additional fees or discounts may apply at checkout.",
   "fee": "Price unknown; OnePA login required for vacancy and ticket pricing. Additional fees or discounts may apply at checkout.",
   "fee_label": "Price and vacancies not visible without login",
-  "annotation_checked_at": "2026-12-01",
+  "annotation_checked_at": "2026-12-05",
   "annotation_sources": [
    "https://www.onepa.gov.sg/events/jdrn-canva-ai-workshop-e26614975"
   ]
@@ -3335,5 +3337,99 @@
    "https://sginnovate.com/event/div0-aisq-workshop-builders-christmas-special"
   ],
   "id": "sginnovate-div0-aisq-workshop-builders-christmas-special"
+ },
+ {
+  "id": "manual-onepa-ai-made-simple-fengshan-mulberry-2026-12-06",
+  "url": "https://www.onepa.gov.sg/courses/ai-made-simple-everyday-digital-life-skills-ai30-c027252374",
+  "name": "AI Made Simple: Everyday Digital Life Skills (AI30) - Fengshan Mulberry",
+  "start": "2026-12-06T02:00:00+00:00",
+  "end": "2026-12-06T04:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Fengshan Mulberry RN",
+  "hosts": [
+   "Fengshan Mulberry RN"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa",
+  "kind": "manual",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "vendors": [],
+  "note": "Beginner course in everyday generative-AI use, including communication, translation, information searches, travel planning, personal organisation, privacy and spotting unreliable information. OnePA lists Dec 6, 10 AM-noon SGT, at S$10. Registration closes Dec 5; OnePA search listed 14/15 seats booked when checked Dec 5, so only one vacancy was shown then. Availability may change.",
+  "fee": "S$10 listed; OnePA course search showed 14 of 15 booked on Dec 5. Verify current availability and checkout total.",
+  "fee_label": "S$10; limited vacancy reported",
+  "annotation_checked_at": "2026-12-05",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/courses/ai-made-simple-everyday-digital-life-skills-ai30-c027252374",
+   "https://www.onepa.gov.sg/courses/search?course=&outlet=Fengshan+Mulberry+RN"
+  ]
+ },
+ {
+  "id": "manual-onepa-ai-career-teck-ghee-2026-12-12",
+  "url": "https://www.onepa.gov.sg/courses/using-ai-to-support-my-career-work-smarter-not-harder-c027237552",
+  "name": "Using AI to Support My Career: Work Smarter, Not Harder - Teck Ghee",
+  "start": "2026-12-12T06:00:00+00:00",
+  "end": "2026-12-12T08:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": false,
+  "sg": true,
+  "venue": "Teck Ghee CC",
+  "hosts": [
+   "Teck Ghee CC"
+  ],
+  "calendar": "OnePA",
+  "source": "onepa",
+  "kind": "manual",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "vendors": [],
+  "note": "Course for working professionals on applying generative AI to drafting, summarising, research and planning. OnePA lists Dec 12, 2-4 PM SGT, with a listed fee range of S$25-S$30. Bring a smartphone, tablet or laptop; an internet connection is needed for app downloads and activities. Verify current availability and checkout total.",
+  "fee": "S$25-S$30 listed; verify current availability and checkout total.",
+  "fee_label": "Paid course (S$25-S$30)",
+  "annotation_checked_at": "2026-12-05",
+  "annotation_sources": [
+   "https://www.onepa.gov.sg/courses/using-ai-to-support-my-career-work-smarter-not-harder-c027237552"
+  ]
+ },
+ {
+  "id": "evt-6ZOuKIeTxV2FwcL",
+  "url": "https://lu.ma/cjws33w7",
+  "name": "WorkBuddy Hands-on Workshop: Get Real Work Done with AI Agents",
+  "note": "In-person Tencent WorkBuddy workshop in Singapore on Dec 5, 2-5 PM SGT. Bring a personal laptop, not a company-issued laptop; no coding experience is needed. Registration is subject to host approval and seats are limited; exact venue is shared after registration. Organizer says first place wins US$1,000, with WorkBuddy Credits and Tencent gifts also up for grabs, but amounts and eligibility for these extra perks are not stated. No general participant credit amount stated. The page says promotional photos and videos will be taken.",
+  "credits": "Prize/perk claims: first place US$1,000; WorkBuddy credits and Tencent gifts are also mentioned, but exact amounts and eligibility are unspecified. No general participant credit amount stated.",
+  "credits_kind": "perk",
+  "annotation_checked_at": "2026-12-05",
+  "annotation_sources": [
+   "https://luma.com/cjws33w7"
+  ]
+ },
+ {
+  "id": "manual-meetup-aumos-frontier-ai-2026-12-05",
+  "url": "https://www.meetup.com/aumos-singapore-ai-builders-open-source/events/317491565/",
+  "name": "Frontier AI, live: what changed this month and what holds up",
+  "start": "2026-12-05T05:30:00+00:00",
+  "end": "2026-12-05T07:00:00+00:00",
+  "tz": "Asia/Singapore",
+  "virtual": true,
+  "sg": false,
+  "venue": "Online (Meetup link shared with RSVPs)",
+  "hosts": [
+   "AI for Everyone Singapore | Beginner to Expert · AumOS"
+  ],
+  "calendar": "AumOS",
+  "source": "meetup-direct-listing",
+  "kind": "manual",
+  "first_seen": "2026-12-05",
+  "last_seen": "2026-12-05",
+  "vendors": [],
+  "note": "Free 90-minute online session for experienced engineers, researchers and senior practitioners. The group plans to review recent frontier AI results, test a claim live on open models and identify research questions. Working knowledge of ML/LLM systems is a prerequisite; newcomers may listen. The host describes itself as a global community-led initiative. Meetup shares the online room link with RSVPs; currently shown for Dec 5, 1:30-3:00 PM SGT.",
+  "fee": "Free per organizer description.",
+  "fee_label": "Free online session",
+  "annotation_checked_at": "2026-12-05",
+  "annotation_sources": [
+   "https://www.meetup.com/aumos-singapore-ai-builders-open-source/events/317491565/"
+  ]
  }
 ]

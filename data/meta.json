@@ -1,8 +1,8 @@
 {
- "refreshed_at": "2026-12-03T23:02:51+00:00",
- "event_count": 111,
- "sg_count": 75,
- "virtual_count": 36,
- "new_today": 5,
- "coverage_note": "Checked Luma feeds and AI/community calendars, selected Meetup groups, SGInnovate, OnePA events and courses, YAI Singapore, and targeted online AI/hackathon sources on 4 Dec SGT. Coverage is partial; some pages return limited detail, Meetup-only events may be missing, OnePA availability and checkout prices can change, and registration status can change. Yuhua's Dec 5 event is restricted to Yuhua residents."
+ "refreshed_at": "2026-12-04T23:04:11+00:00",
+ "event_count": 105,
+ "sg_count": 70,
+ "virtual_count": 35,
+ "new_today": 1,
+ "coverage_note": "Checked Luma feeds and AI/community calendars, selected Meetup groups plus targeted AumOS listing, SGInnovate, OnePA events and courses, YAI Singapore, and targeted online AI/hackathon sources on 5 Dec SGT. Coverage is partial; some pages return limited detail, Meetup-only events may be missing, OnePA availability and checkout prices can change, and registration status can change. Some OnePA events have audience eligibility limits; check listing notes."
 }
