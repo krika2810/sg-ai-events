@@ -2556,7 +2556,7 @@
       "Marine Crescent Gardens RN"
     ],
     "note": "Hands-on beginner workshop to demystify AI; no technical background required, open to all ages, bring your own mobile phone. OnePA lists it for 10 AM-12 PM SGT on Dec 12, registration closing Dec 12; the description states a S$2 fee per pax. Vacancies and booking require OnePA login; additional fees or discounts may apply at checkout.",
-    "fee": "S$2 per pax per the event description; OnePA login required to book. Additional fee(s) and/or discount(s) may apply at checkout.",
+    "fee": "S$2 per pax per event description; OnePA requires login for vacancies/booking, checkout may add fees or discounts.",
     "fee_label": "Paid workshop (S$2 per pax)",
     "annotation_sources": [
       "https://www.onepa.gov.sg/events/mcg-rn-ai-workshop-87534250"
@@ -2761,7 +2761,7 @@
   {
     "id": "manual-onepa-ai-youth-finance-coding-2026-12-09",
     "url": "https://www.onepa.gov.sg/events/tampines-courtview-future-proof-finance-ai-coding-e10788659",
-    "name": "Tampines Courtview: Future Proof Finance + AI + Coding",
+    "name": "Tampines Courtview: Future Proof Finance + AI + Coding (Ages 10-15)",
     "start": "2026-12-09T03:00:00+00:00",
     "end": "2026-12-11T07:00:00+00:00",
     "tz": "Asia/Singapore",
@@ -2777,7 +2777,7 @@
     "first_seen": "2026-12-01",
     "last_seen": "2026-12-01",
     "vendors": [],
-    "note": "Three-day school-holiday programme for ages 10-15, Dec 9-11, 11 AM-3 PM SGT each day, on finance, AI and coding. OnePA event copy says S$99 per person including materials and lunch. Bring a laptop or personal learning device; current vacancies and checkout total require OnePA login and additional fees or discounts may apply.",
+    "note": "Three-day programme for ages 10-15, Dec 9-11, 11 AM-3 PM SGT each day, covering finance, AI and coding. OnePA states S$99 per person including materials and lunch. Bring a laptop or personal learning device; current vacancies and checkout total require OnePA login and additional fees or discounts may apply.",
     "fee": "S$99 per person stated in event copy; confirm current total and availability in OnePA. Additional fees or discounts may apply at checkout.",
     "fee_label": "Paid workshop (S$99 stated; checkout total needs confirmation)",
     "annotation_checked_at": "2026-12-01",
@@ -3420,34 +3420,6 @@
     "last_seen": "2026-12-02"
   },
   {
-    "id": "manual-onepa-ai-made-simple-fengshan-mulberry-2026-12-06",
-    "url": "https://www.onepa.gov.sg/courses/ai-made-simple-everyday-digital-life-skills-ai30-c027252374",
-    "name": "AI Made Simple: Everyday Digital Life Skills (AI30) - Fengshan Mulberry",
-    "start": "2026-12-06T02:00:00+00:00",
-    "end": "2026-12-06T04:00:00+00:00",
-    "tz": "Asia/Singapore",
-    "virtual": false,
-    "sg": true,
-    "venue": "Fengshan Mulberry RN",
-    "hosts": [
-      "Fengshan Mulberry RN"
-    ],
-    "calendar": "OnePA",
-    "source": "onepa",
-    "kind": "manual",
-    "first_seen": "2026-12-05",
-    "last_seen": "2026-12-05",
-    "vendors": [],
-    "note": "Beginner course in everyday generative-AI use, including communication, translation, information searches, travel planning, personal organisation, privacy and spotting unreliable information. OnePA lists Dec 6, 10 AM-noon SGT, at S$10. Registration closes Dec 5; OnePA search listed 14/15 seats booked when checked Dec 5, so only one vacancy was shown then. Availability may change.",
-    "fee": "S$10 listed; OnePA course search showed 14 of 15 booked on Dec 5. Verify current availability and checkout total.",
-    "fee_label": "S$10; limited vacancy reported",
-    "annotation_checked_at": "2026-12-05",
-    "annotation_sources": [
-      "https://www.onepa.gov.sg/courses/ai-made-simple-everyday-digital-life-skills-ai30-c027252374",
-      "https://www.onepa.gov.sg/courses/search?course=&outlet=Fengshan+Mulberry+RN"
-    ]
-  },
-  {
     "id": "manual-onepa-ai-career-teck-ghee-2026-12-12",
     "url": "https://www.onepa.gov.sg/courses/using-ai-to-support-my-career-work-smarter-not-harder-c027237552",
     "name": "Using AI to Support My Career: Work Smarter, Not Harder - Teck Ghee",
@@ -3531,63 +3503,6 @@
     "annotation_sources": [
       "https://www.meetup.com/aumos-singapore-ai-builders-open-source/events/317491565/"
     ]
-  },
-  {
-    "id": "manual-onepa-punggol-ai-metal-art-2026-12-06",
-    "url": "https://www.onepa.gov.sg/events/punggol-coast-cacc-chingay-community-float-making-workshop-e65795483",
-    "name": "Punggol Coast CACC: AI-Powered Metal Art Workshop",
-    "start": "2026-12-06T05:00:00+00:00",
-    "end": "2026-12-06T07:00:00+00:00",
-    "tz": "Asia/Singapore",
-    "virtual": false,
-    "sg": true,
-    "venue": "One Punggol CC, Level 4 Multi-Purpose Hall, 1 Punggol Drive, Singapore",
-    "hosts": [
-      "Punggol Coast CACC"
-    ],
-    "calendar": "OnePA",
-    "source": "onepa",
-    "kind": "manual",
-    "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06",
-    "vendors": [],
-    "note": "OnePA describes an AI-powered art workshop where a questionnaire is transformed into a metal-art design participants make by hand for the PAssionArts Community Float 2027. Listed Dec 6, 1-3 PM SGT at One Punggol CC. Registration closes Dec 6; price and vacancies require OnePA login, and checkout fees or discounts may apply.",
-    "fee": "Price and vacancies not visible without OnePA login; additional fees or discounts may apply at checkout.",
-    "fee_label": "Price and vacancies not visible without login",
-    "annotation_checked_at": "2026-12-06",
-    "annotation_sources": [
-      "https://www.onepa.gov.sg/events/punggol-coast-cacc-chingay-community-float-making-workshop-e65795483"
-    ],
-    "credits": ""
-  },
-  {
-    "id": "manual-onepa-ai-video-amk-2026-12-06",
-    "url": "https://www.onepa.gov.sg/courses/ai-video-made-simple-create-your-first-story-ai30-c027247288",
-    "name": "AI Video Made Simple: Create Your First Story (AI30) - Ang Mo Kio",
-    "start": "2026-12-06T02:00:00+00:00",
-    "end": "2026-12-06T04:00:00+00:00",
-    "tz": "Asia/Singapore",
-    "virtual": false,
-    "sg": true,
-    "venue": "Ang Mo Kio CC",
-    "hosts": [
-      "Ang Mo Kio CC"
-    ],
-    "calendar": "OnePA",
-    "source": "onepa",
-    "kind": "manual",
-    "first_seen": "2026-12-06",
-    "last_seen": "2026-12-06",
-    "vendors": [],
-    "note": "Beginner course on AI-assisted video creation, from ideas and scripts to storyboards, image generation, voice narration, subtitles, music and finished video. OnePA lists Dec 6, 10 AM-noon SGT for S$10. OnePA course page lists S$10. Registration closes Dec 6. The earlier course-search result showed 15/15 booked, so availability may already be closed; confirm with OnePA.",
-    "fee": "S$10 listed; earlier course search showed 15/15 booked. Registration closes Dec 6; confirm availability.",
-    "fee_label": "S$10; reported full",
-    "annotation_checked_at": "2026-12-06",
-    "annotation_sources": [
-      "https://www.onepa.gov.sg/courses/ai-video-made-simple-create-your-first-story-ai30-c027247288",
-      "https://www.onepa.gov.sg/courses/search?course=&outlet=Ang+Mo+Kio+CC"
-    ],
-    "credits": ""
   },
   {
     "id": "manual-meetup-platform-ai-sre-2026-12-09",
@@ -3788,6 +3703,171 @@
     "annotation_checked_at": "2026-12-06",
     "annotation_sources": [
       "https://luma.com/lablab-ckep"
+    ]
+  },
+  {
+    "id": "manual-starfield-dark-factory-2026-12-14",
+    "url": "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon",
+    "name": "Dark Factory Hackathon",
+    "start": "2026-12-14T18:00:00+01:00",
+    "end": "2026-12-21T18:00:00+01:00",
+    "tz": "Europe/Warsaw",
+    "virtual": true,
+    "sg": false,
+    "venue": "Online",
+    "hosts": [
+      "Starfield Labs"
+    ],
+    "calendar": "Starfield Labs",
+    "source": "organizer-page-verified",
+    "kind": "manual",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "vendors": [],
+    "note": "Free global online hackathon. Build a multi-agent system with at least three agents that plan, hand off and check each other through BAND; any model is allowed, open-weight models encouraged. Teams of 1-6. Organizer lists kickoff Dec 14, 6 PM and closing Dec 21, 6 PM Warsaw time; registration and submissions close at the end. No prize value stated on the organizer page.",
+    "fee": "Free to join; prizes not specified on organizer page.",
+    "fee_label": "Free; prize details not listed",
+    "annotation_checked_at": "2026-12-07",
+    "annotation_sources": [
+      "https://starfieldlabs.ai/ai-hackathons/dark-factory-hackathon"
+    ]
+  },
+  {
+    "id": "manual-meetup-ai-ethics-monthlymixer-2026-12-09",
+    "url": "https://www.meetup.com/ac-sin/events/phcqrtyjcqbmb/",
+    "name": "Applied AI Ethics MonthlyMixer: Where Innovation Meets Responsibility",
+    "start": "2026-12-09T17:00:00+08:00",
+    "end": "2026-12-09T19:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": true,
+    "sg": false,
+    "venue": "Online, global networking platform",
+    "hosts": [
+      "Analytics.Club Singapore"
+    ],
+    "calendar": "Analytics.Club Singapore",
+    "source": "meetup-direct-listing",
+    "kind": "manual",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "vendors": [],
+    "note": "Free online, open-format global gathering for people building and questioning AI, with discussion of applications, ethics, bias and transparency. Self-directed networking and topic channels rather than a webinar or panel. Meetup lists Dec 9, 5-7 PM Singapore time. No registration or attendance guarantee claimed.",
+    "fee": "No fee mentioned in the Meetup listing.",
+    "fee_label": "Online Meetup listing",
+    "annotation_checked_at": "2026-12-07",
+    "annotation_sources": [
+      "https://www.meetup.com/ac-sin/events/phcqrtyjcqbmb/"
+    ]
+  },
+  {
+    "id": "manual-meetup-longtail-3d-annotation-2026-12-09",
+    "url": "https://www.meetup.com/singapore-computer-vision-meetup/events/317415261/",
+    "name": "How to Let Long-tail Guide Your 3D Annotation Workshop",
+    "start": "2026-12-09T01:00:00+08:00",
+    "end": "2026-12-09T02:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": true,
+    "sg": false,
+    "venue": "Online (Zoom registration)",
+    "hosts": [
+      "Singapore AI, Machine Learning and Computer Vision Meetup"
+    ],
+    "calendar": "Singapore AI, Machine Learning and Computer Vision Meetup",
+    "source": "meetup-direct-listing",
+    "kind": "manual",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "vendors": [],
+    "note": "Online workshop on finding long-tail autonomous-driving scenarios in synchronized multimodal data, labeling them in 3D, and evaluating model performance. Organizer listing gives Dec 8, 9-10 AM PST, which converts to Dec 9, 1-2 AM SGT. Zoom registration required.",
+    "fee": "No fee mentioned in the Meetup listing.",
+    "fee_label": "Online Meetup listing",
+    "annotation_checked_at": "2026-12-07",
+    "annotation_sources": [
+      "https://www.meetup.com/singapore-computer-vision-meetup/events/317415261/"
+    ]
+  },
+  {
+    "id": "manual-meetup-cv-ai-ml-dec-10-2026",
+    "url": "https://www.meetup.com/singapore-computer-vision-meetup/events/316757901/",
+    "name": "AI, ML and Computer Vision Meetup (Dec 10)",
+    "start": "2026-12-11T01:00:00+08:00",
+    "end": "2026-12-11T03:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": true,
+    "sg": false,
+    "venue": "Online (Zoom registration)",
+    "hosts": [
+      "Singapore AI, Machine Learning and Computer Vision Meetup"
+    ],
+    "calendar": "Singapore AI, Machine Learning and Computer Vision Meetup",
+    "source": "meetup-direct-listing",
+    "kind": "manual",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "vendors": [],
+    "note": "Online meetup with talks on evaluation slices in computer vision, production AI agents, physical-AI simulation pipelines, video-language-model prompting, and voice for physical AI. Meetup lists Dec 10, 9-11 AM PST, equivalent to Dec 11, 1-3 AM SGT. Speakers represent their own views; see listing for details.",
+    "fee": "No fee mentioned in the Meetup listing.",
+    "fee_label": "Online Meetup listing",
+    "annotation_checked_at": "2026-12-07",
+    "annotation_sources": [
+      "https://www.meetup.com/singapore-computer-vision-meetup/events/316757901/"
+    ]
+  },
+  {
+    "id": "manual-meetup-marketing-ai-report-2026-12-10",
+    "url": "https://www.meetup.com/singapore-artificial-intelligence/events/317591939/",
+    "name": "Automate Your Weekly Marketing Report: Google Ads, GA4 & Meta in One Prompt",
+    "start": "2026-12-10T22:30:00+08:00",
+    "end": "2026-12-10T23:30:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": true,
+    "sg": false,
+    "venue": "Online",
+    "hosts": [
+      "Singapore Artificial Intelligence"
+    ],
+    "calendar": "Singapore Artificial Intelligence",
+    "source": "meetup-direct-listing",
+    "kind": "manual",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "vendors": [
+      "Google",
+      "Meta"
+    ],
+    "note": "Online live demo showing how an AI tool connects Google Ads, GA4 and Meta Ads data to create a cross-channel weekly report, compute week-over-week changes, and save a reusable report. Meetup lists Dec 10, 10:30-11:30 PM SGT. Audience includes marketers, founders and agency account managers.",
+    "fee": "No fee mentioned in the Meetup listing.",
+    "fee_label": "Online Meetup listing",
+    "annotation_checked_at": "2026-12-07",
+    "annotation_sources": [
+      "https://www.meetup.com/singapore-artificial-intelligence/events/317591939/"
+    ]
+  },
+  {
+    "id": "manual-onepa-yew-tee-genai-senior-2026-12-16",
+    "url": "https://www.onepa.gov.sg/events/yew-tee-aac-digital-for-life-digital-club-yew-tee-s1-16-december-2026-46813101",
+    "name": "[Yew Tee AAC] Digital for Life: Explore Information Online and Use Gen AI (Dec 16)",
+    "start": "2026-12-16T13:00:00+08:00",
+    "end": "2026-12-16T17:30:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true,
+    "venue": "Yew Tee Community Club, #05-12, 20 Choa Chu Kang Street 52, Singapore 689286",
+    "hosts": [
+      "Yew Tee AAC"
+    ],
+    "calendar": "OnePA",
+    "source": "onepa",
+    "kind": "manual",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "vendors": [],
+    "note": "For seniors aged 50+ only. Topic: finding information online and common features/steps for using generative AI. OnePA lists separate sessions on Dec 16: Mandarin, 1-3 PM; English, 3:30-5:30 PM SGT. Registration closes Dec 16. Vacancies and price are login-gated; check current availability and select the language-specific session.",
+    "fee": "Vacancies and price hidden behind OnePA login.",
+    "fee_label": "Login required for price and availability",
+    "annotation_checked_at": "2026-12-07",
+    "annotation_sources": [
+      "https://www.onepa.gov.sg/events/yew-tee-aac-digital-for-life-digital-club-yew-tee-s1-16-december-2026-46813101"
     ]
   }
 ]
