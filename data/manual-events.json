@@ -3869,5 +3869,172 @@
     "annotation_sources": [
       "https://www.onepa.gov.sg/events/yew-tee-aac-digital-for-life-digital-club-yew-tee-s1-16-december-2026-46813101"
     ]
+  },
+  {
+    "id": "manual-sginnovate-silver-standard-seniors-ai-2027-01-22",
+    "url": "https://www.sginnovate.com/event/silver-standard-designing-seniors-ai-era",
+    "name": "Silver Standard: Designing for Seniors in the AI Era",
+    "start": "2027-01-22T13:00:00+08:00",
+    "end": "2027-01-22T16:30:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true,
+    "venue": "32 Carpenter Street, Singapore 059911",
+    "hosts": [
+      "SGInnovate"
+    ],
+    "calendar": "SGInnovate",
+    "source": "sginnovate-owning-page+curated-annotations",
+    "kind": "manual",
+    "first_seen": "2026-12-07",
+    "last_seen": "2026-12-07",
+    "vendors": [],
+    "note": "Practitioner-led half-day workshop on senior-first digital product design in the AI era: live teardown of senior user flows using a 32-point checklist, voice-first AI and AI-companion design, and a 30-day product fix. Official page lists Jan 22, 1-4:30 PM SGT at 32 Carpenter Street. Audience: product, design, engineering and CX teams; no prior AI/accessibility training required. Price and registration requirements not found on organizer page.",
+    "fee": "No price stated on organizer page when checked Dec 8; verify booking terms.",
+    "fee_label": "Price not stated",
+    "annotation_checked_at": "2026-12-08",
+    "annotation_sources": [
+      "https://www.sginnovate.com/event/silver-standard-designing-seniors-ai-era"
+    ]
+  },
+  {
+    "id": "evt-ICgGPQ3IzKOiUcp",
+    "url": "https://lu.ma/87y7531e",
+    "kind": "manual",
+    "source": "curated-annotations",
+    "first_seen": "2026-12-07",
+    "name": "Satay & AI Agents with Faisal Masood - FDE at LangChain",
+    "venue": "Satay Street @ Lau Pa Sat, Boon Tat St, Singapore 068807",
+    "hosts": [
+      "AI Tinkerers Singapore"
+    ],
+    "note": "In-person discussion over food with AI Tinkerers Singapore and Faisal Masood of LangChain about building agentic workflows, where they fail and which evaluations catch issues. Luma lists Dec 9, 7-9 PM SGT. Food and drinks are at attendees own cost; registration page showed four spots remaining when checked Dec 8.",
+    "fee": "Food and drinks at attendee cost; no event ticket price stated.",
+    "annotation_checked_at": "2026-12-08",
+    "annotation_sources": [
+      "https://lu.ma/87y7531e"
+    ],
+    "start": "2026-12-09T19:00:00+08:00",
+    "end": "2026-12-09T21:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true
+  },
+  {
+    "id": "evt-9hNylYikEr0WHjV",
+    "url": "https://lu.ma/klwe7a0t",
+    "kind": "manual",
+    "source": "curated-annotations",
+    "first_seen": "2026-12-07",
+    "name": "65labs Unconference: How the World's Leading AI Labs Think About Personal Agents",
+    "venue": "SQ Collective, Singapore",
+    "hosts": [
+      "65labs"
+    ],
+    "note": "Unconference on personal agents, with speakers from SpaceXAI/Grok Bot, OpenAI Dots and Meta/Muse. Schedule: 6 PM doors, 6:30 talks, 7:30 community demos, 8:15 breakouts, 9 PM close. Registration requires host approval; organizer says no company pitches or sales presentations, educational content only.",
+    "fee": "Approval required; no ticket price stated.",
+    "annotation_checked_at": "2026-12-08",
+    "annotation_sources": [
+      "https://lu.ma/klwe7a0t"
+    ],
+    "start": "2026-12-16T18:00:00+08:00",
+    "end": "2026-12-16T21:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true
+  },
+  {
+    "id": "evt-wzjcKoFvvghG9xv",
+    "url": "https://lu.ma/i3jmazhr",
+    "kind": "manual",
+    "source": "curated-annotations",
+    "first_seen": "2026-12-07",
+    "name": "Hands-on Workshop with Temporal Technologies",
+    "venue": "Venue TBC",
+    "hosts": [
+      "AI Tinkerers Singapore"
+    ],
+    "note": "Hands-on workflow durability workshop: interrupt a worker mid-job, restart it and inspect workflow history to see what completed and where execution resumed. Bring a laptop. Luma says Temporal Cloud credits are provided for further experimentation. Venue TBC; registration requires host approval.",
+    "fee": "Temporal Cloud credits provided, amount not stated; host approval required.",
+    "annotation_checked_at": "2026-12-08",
+    "annotation_sources": [
+      "https://lu.ma/i3jmazhr"
+    ],
+    "start": "2027-02-23T17:00:00+08:00",
+    "end": "2027-02-23T20:30:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true,
+    "credits": "Temporal Cloud credits provided for further experimentation; amount not stated.",
+    "credits_kind": "credits"
+  },
+  {
+    "id": "evt-F6Z75Q6kbY9h58e",
+    "url": "https://lu.ma/3ydgs1c0",
+    "kind": "manual",
+    "source": "curated-annotations",
+    "first_seen": "2026-12-07",
+    "name": "The One About Agent Trajectories and Evaluation Design",
+    "venue": "Lorong AI @ One-North, 69 Ayer Rajah Crescent, Singapore 139961",
+    "hosts": [
+      "Lorong AI"
+    ],
+    "note": "Technical discussion on evaluating agent behaviours and trajectories, not just final answers. Talks cover behaviour-level evaluation for self-improving/collaborating agents, structured evaluation design with METIS, and lessons from production voice-agent evaluations. Registration requires host approval.",
+    "fee": "Host approval required; no price or attendee credits stated.",
+    "annotation_checked_at": "2026-12-08",
+    "annotation_sources": [
+      "https://lu.ma/3ydgs1c0"
+    ],
+    "start": "2027-01-06T15:00:00+08:00",
+    "end": "2027-01-06T17:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true
+  },
+  {
+    "id": "evt-vNIJZpKALYkvzA7",
+    "url": "https://lu.ma/smu-x-codexsg",
+    "kind": "manual",
+    "source": "curated-annotations",
+    "first_seen": "2026-12-07",
+    "name": "Codex Community Meetup - Singapore",
+    "venue": "SMU, Singapore (exact room shared after registration)",
+    "hosts": [
+      "Codex Community Events"
+    ],
+    "note": "Community-organized Codex Singapore gathering with local project demos, Q&A and builder networking, in partnership with SMU .Hack. Open to developers, students, founders and those curious about Codex; no experience required. Registration requires host approval; provide a name and LinkedIn or GitHub. Not an official OpenAI event.",
+    "fee": "Approval required; no ticket price or attendee credits stated.",
+    "annotation_checked_at": "2026-12-08",
+    "annotation_sources": [
+      "https://lu.ma/smu-x-codexsg"
+    ],
+    "start": "2026-12-11T19:00:00+08:00",
+    "end": "2026-12-11T22:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true
+  },
+  {
+    "id": "evt-OZyu8tlnSlbQrlr",
+    "url": "https://luma.com/e8k42d81",
+    "kind": "manual",
+    "source": "curated-annotations",
+    "first_seen": "2026-12-07",
+    "name": "Codex Community Online Meetup",
+    "venue": "Online via Google Meet",
+    "hosts": [
+      "Codex Community Events"
+    ],
+    "note": "Community-led online Codex meetup in Bahasa Indonesia for developers/builders, especially those outside Jakarta. Tech talk topic TBA then Q&A. Free; host approval required, with priority for those based outside Jakarta; approved attendees receive Google Meet details.",
+    "fee": "Free; host approval required.",
+    "annotation_checked_at": "2026-12-08",
+    "annotation_sources": [
+      "https://luma.com/e8k42d81"
+    ],
+    "start": "2026-12-19T17:00:00+08:00",
+    "end": "2026-12-19T18:30:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": true,
+    "sg": false
   }
 ]
