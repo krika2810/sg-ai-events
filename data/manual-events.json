@@ -4036,5 +4036,168 @@
     "tz": "Asia/Singapore",
     "virtual": true,
     "sg": false
+  },
+  {
+    "id": "manual-llsg-ai-world-of-work-2026-12-09",
+    "name": "AI & The World of Work",
+    "url": "https://www.lifelonglearningsg.org/events/details/ai-world-of-work",
+    "start": "2026-12-09T19:30:00+08:00",
+    "end": "2026-12-09T20:30:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": true,
+    "sg": false,
+    "venue": "Online",
+    "hosts": [
+      "Lifelong Learning SG",
+      "North West CDC"
+    ],
+    "calendar": "Lifelong Learning SG",
+    "source": "organizer-page-verified",
+    "kind": "manual",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "note": "Free beginner-level online session about basic AI, everyday workplace uses, responsible use, confidentiality and checking AI outputs. Organizer lists Dec 9, 7:30-8:30 PM SGT.",
+    "fee": "Free.",
+    "fee_label": "Free",
+    "annotation_checked_at": "2026-12-09",
+    "annotation_sources": [
+      "https://www.lifelonglearningsg.org/events/details/ai-world-of-work"
+    ]
+  },
+  {
+    "id": "manual-llsg-work-less-ai-agents-2026-12-10",
+    "name": "Work Less, Achieve More: The Power of AI Agents",
+    "url": "https://www.lifelonglearningsg.org/events/details/work-less-achieve-more",
+    "start": "2026-12-10T12:00:00+08:00",
+    "end": "2026-12-10T13:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true,
+    "venue": "Connect by SWDA, Lifelong Learning Institute, 11 Eunos Road 8, #01-01, Singapore 408601",
+    "hosts": [
+      "Lifelong Learning SG",
+      "Heicoders Academy"
+    ],
+    "calendar": "Lifelong Learning SG",
+    "source": "organizer-page-verified",
+    "kind": "manual",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "note": "Free practical introduction to AI agents and workplace use cases, with demonstrations using Manus AI. The organizer page listed capacity 1 at the time checked; current availability may change.",
+    "fee": "Free.",
+    "fee_label": "Free",
+    "annotation_checked_at": "2026-12-09",
+    "annotation_sources": [
+      "https://www.lifelonglearningsg.org/events/details/work-less-achieve-more"
+    ]
+  },
+  {
+    "id": "manual-llsg-future-ready-ai-careers-2026-12-12",
+    "name": "Future-Ready Careers: Thriving in an AI-Powered World",
+    "url": "https://www.lifelonglearningsg.org/events/details/future-ready-ai-powered-world",
+    "start": "2026-12-12T12:30:00+08:00",
+    "end": "2026-12-12T13:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true,
+    "venue": "SIT Campus Heart, Block W1, Level 1, 1 Punggol Coast Road, Singapore 828608",
+    "hosts": [
+      "Lifelong Learning SG",
+      "South West CDC"
+    ],
+    "calendar": "Lifelong Learning SG",
+    "source": "organizer-page-verified",
+    "kind": "manual",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "note": "Free short workshop on how AI is changing work, practical uses, and skills for adapting to an AI-powered workplace.",
+    "fee": "Free.",
+    "fee_label": "Free",
+    "annotation_checked_at": "2026-12-09",
+    "annotation_sources": [
+      "https://www.lifelonglearningsg.org/events/details/future-ready-ai-powered-world"
+    ]
+  },
+  {
+    "id": "manual-llsg-ai-video-workshop-2026-12-12",
+    "name": "AI SkillsFuture Program: Free Hands-On AI Workshop",
+    "url": "https://www.lifelonglearningsg.org/events/details/ai-skillsfuture-program",
+    "start": "2026-12-12T13:00:00+08:00",
+    "end": "2026-12-12T17:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true,
+    "venue": "Lifelong Learning Institute, TR2-1, Level 2, 11 Eunos Road 8, Singapore 408601",
+    "hosts": [
+      "Lifelong Learning SG",
+      "Tiny Island Productions",
+      "ITE"
+    ],
+    "calendar": "Lifelong Learning SG",
+    "source": "organizer-page-verified",
+    "kind": "manual",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "note": "Free hands-on workshop on AI-generated video and media production: character concepts, storyboards, video generation and editing. Organizer states no prior filmmaking or video experience is required.",
+    "fee": "Free.",
+    "fee_label": "Free",
+    "annotation_checked_at": "2026-12-09",
+    "annotation_sources": [
+      "https://www.lifelonglearningsg.org/events/details/ai-skillsfuture-program"
+    ]
+  },
+  {
+    "id": "manual-llsg-gen-ai-webinar-2027-01-09",
+    "name": "Gen AI - Beyond Information Searching",
+    "url": "https://www.lifelonglearningsg.org/events/details/gen-ai-beyond-information-searching",
+    "start": "2027-01-09T10:00:00+08:00",
+    "end": "2027-01-09T11:30:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": true,
+    "sg": false,
+    "venue": "Online",
+    "hosts": [
+      "Lifelong Learning SG",
+      "North West CDC"
+    ],
+    "calendar": "Lifelong Learning SG",
+    "source": "organizer-page-verified",
+    "kind": "manual",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "note": "Free introductory webinar on ChatGPT and Gemini, everyday uses, prompt writing, data privacy, accuracy and bias.",
+    "fee": "Free.",
+    "fee_label": "Free",
+    "annotation_checked_at": "2026-12-09",
+    "annotation_sources": [
+      "https://www.lifelonglearningsg.org/events/details/gen-ai-beyond-information-searching"
+    ]
+  },
+  {
+    "id": "manual-aicd-global-app-agent-hackathon-2027-01-16",
+    "name": "AICD Global Hackathon 2027: App + Agent",
+    "url": "https://aicommunitydays.ai/hackathon",
+    "start": "2027-01-16T16:00:00+08:00",
+    "end": "2027-04-25T00:30:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": true,
+    "sg": false,
+    "venue": "Online via Microsoft Teams",
+    "hosts": [
+      "AI Community Days"
+    ],
+    "calendar": "AI Community Days",
+    "source": "organizer-page-verified+curated-annotations",
+    "kind": "manual",
+    "first_seen": "2026-12-09",
+    "last_seen": "2026-12-09",
+    "note": "Worldwide online team hackathon: teams of 2-5 build an app and an AI agent, with a person in control. Team applications close Jan 5, 2027 at 23:59 Paris time; global kickoff Jan 16 at 08:00 UTC; country demos Feb 8-21; continental finals Mar 6-7; global final Apr 24 at 13:00-16:30 UTC. No participation fee; 18+ only. The organizer lists winner titles, a trophy for the global winner, certificates and features; partner prizes are not confirmed on the page. Entry requires applying as a team and selection.",
+    "fee": "No participation fee; application and selection required.",
+    "fee_label": "Free; team application required",
+    "annotation_checked_at": "2026-12-09",
+    "annotation_sources": [
+      "https://aicommunitydays.ai/hackathon",
+      "https://aicommunitydays.ai/cfp/aicd-global-hackathon-2027"
+    ]
   }
 ]
