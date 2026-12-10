@@ -4199,5 +4199,58 @@
       "https://aicommunitydays.ai/hackathon",
       "https://aicommunitydays.ai/cfp/aicd-global-hackathon-2027"
     ]
+  },
+  {
+    "id": "manual-claude-impact-lab-green-buildings-2027-01-28",
+    "name": "Claude Impact Lab Singapore: Build Agentic AI for Greener Public Buildings",
+    "url": "https://luma.com/83a2sbfn",
+    "start": "2027-01-28T09:00:00+08:00",
+    "end": "2027-01-29T17:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true,
+    "venue": "Ngee Ann Polytechnic, School of Design & Environment, 535 Clementi Road, Singapore 599489",
+    "hosts": [
+      "Jothi Periasamy | Anthropic Claude Community Events",
+      "Ngee Ann Polytechnic"
+    ],
+    "calendar": "Anthropic Claude Community Events",
+    "source": "organizer-page-verified+curated-annotations",
+    "kind": "manual",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "note": "Free two-day hands-on agentic AI lab for Singapore public-building energy efficiency and facilities management. Topics include Claude Code agents, subagents, MCP-connected building data, HVAC fault detection, energy benchmarking and safety guardrails. Organizer lists Jan 28-29, 9 AM-5 PM SGT; limited seats, registration required. No attendee credits stated.",
+    "fee": "Free; limited seats and registration required.",
+    "fee_label": "Free; registration required",
+    "annotation_checked_at": "2026-12-10",
+    "annotation_sources": [
+      "https://luma.com/83a2sbfn"
+    ]
+  },
+  {
+    "id": "manual-intellisoft-agentic-ai-automations-2026-12-17",
+    "name": "Create Agentic AI Automations Without Coding (n8n, Copilot Studio and Flowise)",
+    "url": "https://www.trainingint.com/create-agentic-ai-automations-without-coding",
+    "start": "2026-12-17T09:00:00+08:00",
+    "end": "2026-12-18T17:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true,
+    "venue": "Intellisoft Training Centre, Fortune Centre, 190 Middle Road, Singapore 188979",
+    "hosts": [
+      "Intellisoft Training Pte Ltd"
+    ],
+    "calendar": "Intellisoft Training",
+    "source": "organizer-page-verified+curated-annotations",
+    "kind": "manual",
+    "first_seen": "2026-12-10",
+    "last_seen": "2026-12-10",
+    "note": "Two-day, 16-hour classroom course on building no-code AI automations and agents with n8n, Copilot Studio and Flowise. Organizer lists a Dec 17-18 class (other upcoming cohorts are listed separately). Full fee S$1,090 including GST; published eligible funding rates are S$590 (50%) or S$390 (70%) for specified Singaporean/PR categories. Confirm eligibility and current terms with the organizer. No attendee credits or event prizes stated.",
+    "fee": "S$1,090 including GST before funding; published eligible funding rates S$590 or S$390 incl. GST for specified categories. Confirm eligibility and current terms.",
+    "fee_label": "Paid course; eligible funding may reduce cost",
+    "annotation_checked_at": "2026-12-10",
+    "annotation_sources": [
+      "https://www.trainingint.com/create-agentic-ai-automations-without-coding"
+    ]
   }
 ]

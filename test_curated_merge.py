@@ -1,6 +1,15 @@
 import unittest,importlib.util,copy,json,pathlib
+from datetime import datetime, timezone, timedelta
 P=pathlib.Path(__file__).parent
 s=importlib.util.spec_from_file_location('refresh',P/'refresh.py');r=importlib.util.module_from_spec(s);s.loader.exec_module(r)
+class MetaTimestamp(unittest.TestCase):
+ def test_refreshed_at_is_utc_and_not_in_the_future(self):
+  meta=json.loads((P/'data/meta.json').read_text())
+  refreshed=datetime.fromisoformat(meta['refreshed_at'].replace('Z','+00:00'))
+  self.assertIsNotNone(refreshed.tzinfo, 'refreshed_at must include a timezone')
+  self.assertEqual(refreshed.utcoffset(),timedelta(0), 'refreshed_at must be UTC')
+  self.assertLessEqual(refreshed,datetime.now(timezone.utc)+timedelta(minutes=5),
+                       'refreshed_at must not be ahead of the real UTC clock')
 class CuratedMerge(unittest.TestCase):
  def setUp(self):
   self.live=dict(id='live-id',url='https://lu.ma/same',name='Changed official title',start='2026-12-02T10:00:00Z',end='2026-12-02T13:00:00Z',venue='New live venue',sg=True,virtual=False,kind='luma',source='live',first_seen='2026-11-21',last_seen='2026-11-21')

@@ -1,8 +1,8 @@
 {
- "refreshed_at": "2026-12-09T23:04:00+00:00",
- "event_count": 125,
- "sg_count": 78,
- "virtual_count": 47,
- "new_today": 6,
- "coverage_note": "Checked Luma feeds and AI/community calendars, selected Meetup groups plus targeted agent-community listings, SGInnovate, OnePA events and courses, YAI Singapore, targeted worldwide online AI/hackathon sources, and verified Lifelong Learning SG events plus the AI Community Days global hackathon on 9 Dec SGT. Coverage is partial; some pages return limited detail, Meetup-only events may be missing, OnePA availability and checkout prices can change, and registration status can change. Some OnePA events have audience eligibility limits; check listing notes."
+ "refreshed_at": "2026-12-09T23:03:14+00:00",
+ "event_count": 121,
+ "sg_count": 77,
+ "virtual_count": 44,
+ "new_today": 7,
+ "coverage_note": "Checked Luma feeds and AI/community calendars, selected Meetup groups plus targeted agent-community listings, SGInnovate, OnePA events and courses, YAI Singapore, targeted worldwide online AI/hackathon sources, and verified Singapore AI agent events on 10 Dec SGT. Coverage is partial; some pages return limited detail, Meetup-only events may be missing, OnePA availability and checkout prices can change, and registration status can change. Some OnePA events have audience eligibility limits; check listing notes."
 }
