@@ -4252,5 +4252,153 @@
     "annotation_sources": [
       "https://www.trainingint.com/create-agentic-ai-automations-without-coding"
     ]
+  },
+  {
+    "id": "manual-supabase-builder-day-singapore-2026-12-10",
+    "name": "Supabase Builder Day: Singapore × Codex Community",
+    "url": "https://luma.com/supabase-builder-day-singapore",
+    "start": "2026-12-10T18:00:00+08:00",
+    "end": "2026-12-10T21:30:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true,
+    "venue": "Lorong AI @ One-North, 69 Ayer Rajah Crescent, Level 3 Vidacity, Singapore 139961",
+    "hosts": [
+      "Supabase Community Events",
+      "Codex Community Singapore"
+    ],
+    "calendar": "Supabase Builder Day",
+    "source": "organizer-page-verified+curated-annotations",
+    "kind": "manual",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "note": "In-person Singapore event. Current event page says all participants receive US$100 Codex credits, US$50 OpenAI API credits, and US$25 Stripe credits. Winner-only Singapore prizes: 1st Meta Quest 3, US$300 Supabase credits and swag; 2nd/3rd US$150 Supabase credits and swag. Separate global-finalist prizes include Supabase and Stripe credits. Page lists 6:00-9:30 PM SGT and says the event was sold out when checked; no current entry availability implied.",
+    "fee": "Free; sold out when checked.",
+    "fee_label": "Free; reported sold out",
+    "credits": "All participants: US$100 Codex credits + US$50 OpenAI API credits + US$25 Stripe credits. Separate winner-only Singapore prizes: 1st Meta Quest 3 + US$300 Supabase credits + swag; 2nd/3rd US$150 Supabase credits + swag each. Global-finalist prizes are separate.",
+    "credits_kind": "credits",
+    "annotation_checked_at": "2026-12-11",
+    "annotation_sources": [
+      "https://luma.com/supabase-builder-day-singapore"
+    ],
+    "vendors": [
+      "OpenAI",
+      "Supabase"
+    ]
+  },
+  {
+    "id": "manual-google-antigravity-cloud-run-2027-03-10",
+    "name": "Builder Show & Tell with Google Antigravity and Cloud Run",
+    "url": "https://lu.ma/pc1smd46",
+    "start": "2027-03-10T18:00:00+08:00",
+    "end": "2027-03-10T21:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true,
+    "venue": "Google Singapore, 70 Pasir Panjang Road, #03-71, Singapore 117371",
+    "hosts": [
+      "AI Tinkerers Singapore"
+    ],
+    "calendar": "AI Tinkerers Singapore",
+    "source": "organizer-page-verified+curated-annotations",
+    "kind": "manual",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "note": "Hands-on builder show-and-tell: demo and build with Google Antigravity and deploy to Cloud Run. Registration requires host approval; no attendee credits, prize or admission price stated on the organiser page.",
+    "fee": "Price not stated; host approval required.",
+    "fee_label": "Price and approval status need confirmation",
+    "annotation_checked_at": "2026-12-11",
+    "annotation_sources": [
+      "https://lu.ma/pc1smd46"
+    ],
+    "vendors": [
+      "Google"
+    ]
+  },
+  {
+    "id": "manual-ai-builders-network-executive-assistant-workshop-2026-12-11",
+    "name": "Build Your AI Executive Assistant with Claude Code or ChatGPT Codex",
+    "url": "https://aibuilders.network/workshops/build-executive-assistant/",
+    "start": "2026-12-11T09:30:00+08:00",
+    "end": "2026-12-11T17:30:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true,
+    "venue": "Sequoia Group Learning Space, Singapore",
+    "hosts": [
+      "AI Builders Network"
+    ],
+    "calendar": "AI Builders Network",
+    "source": "organizer-page-verified+curated-annotations",
+    "kind": "manual",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "note": "Full-day practical workshop on setting up an AI executive assistant with Claude Code or ChatGPT Codex, context engineering, voice-matched drafting, connectors, task prioritisation and reusable workflows. Organizer lists S$488 nett; paid Claude Pro or ChatGPT Plus required for the hands-on agent. Free reattendance at a future run and post-workshop support group are stated.",
+    "fee": "S$488 nett; Claude Pro or ChatGPT Plus subscription is separate and required.",
+    "fee_label": "Paid workshop",
+    "annotation_checked_at": "2026-12-11",
+    "annotation_sources": [
+      "https://aibuilders.network/workshops/build-executive-assistant/"
+    ],
+    "vendors": [
+      "Anthropic",
+      "OpenAI"
+    ]
+  },
+  {
+    "id": "manual-intellexicon-claude-ai-workshop-2026-12-12",
+    "name": "Claude AI for Work and Business: The Complete Toolkit in One Day",
+    "url": "https://www.eventbrite.sg/e/claude-ai-for-work-and-business-the-complete-toolkit-in-one-day-tickets-2003045938322",
+    "start": "2026-12-12T10:00:00+08:00",
+    "end": "2026-12-12T17:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": true,
+    "sg": false,
+    "venue": "Online",
+    "hosts": [
+      "INTELLEXICON SINGAPORE"
+    ],
+    "calendar": "Eventbrite",
+    "source": "organizer-page-verified+curated-annotations",
+    "kind": "manual",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "note": "Online, one-day hands-on workshop with Claude Projects, Artifacts, Skills, multi-step tasks and Claude Code demonstrations. Organizer listing says a free Claude account is sufficient for participation; multi-step tasks and Claude Code demos require paid plan. Eventbrite page gives dates and curriculum, but a fee could not be confirmed from retrieved listing text. Confirm any charge/registration status on the ticket page.",
+    "fee": "Price not confirmed; check ticket page.",
+    "fee_label": "Price not confirmed",
+    "annotation_checked_at": "2026-12-11",
+    "annotation_sources": [
+      "https://www.eventbrite.sg/e/claude-ai-for-work-and-business-the-complete-toolkit-in-one-day-tickets-2003045938322"
+    ],
+    "vendors": [
+      "Anthropic"
+    ]
+  },
+  {
+    "id": "manual-ai-collective-open-vs-closed-2026-12-12",
+    "name": "Open vs Closed: Who Owns the Future of AI? (w/ The AI Collective)",
+    "url": "https://lu.ma/aic-na-12-12",
+    "start": "2026-12-12T15:00:00+08:00",
+    "end": "2026-12-12T17:30:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": true,
+    "sg": false,
+    "venue": "Online",
+    "hosts": [
+      "The AI Collective",
+      "Shadrack Otieno"
+    ],
+    "calendar": "The AI Collective",
+    "source": "organizer-page-verified+curated-annotations",
+    "kind": "manual",
+    "first_seen": "2026-12-11",
+    "last_seen": "2026-12-11",
+    "note": "Online discussion on open versus closed approaches to AI and who shapes the future of AI. Luma lists Dec 12, 10 AM–12:30 PM (UTC+03), which is 3:00–5:30 PM SGT; registration is subject to host approval and space is limited. No credits stated.",
+    "fee": "Free; host approval required.",
+    "fee_label": "Free; approval required",
+    "annotation_checked_at": "2026-12-11",
+    "annotation_sources": [
+      "https://luma.com/aic-na-12-12"
+    ]
   }
 ]
