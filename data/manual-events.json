@@ -4478,5 +4478,87 @@
     "annotation_sources": [
       "https://www.scape.sg/whats-on/ai-that-works/"
     ]
+  },
+  {
+    "id": "manual-saia-ai-discovery-clinic-2026-12-15",
+    "name": "AI Discovery Clinic by Singapore AI Association",
+    "url": "https://luma.com/r7tqc2sp",
+    "start": "2026-12-15T14:00:00+08:00",
+    "end": "2026-12-15T18:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true,
+    "venue": "Lifelong Learning Institute, Event Hall 2-1, Level 2, 11 Eunos Road 8, Singapore 408601",
+    "hosts": [
+      "Singapore AI Association"
+    ],
+    "calendar": "Singapore AI Association",
+    "source": "organizer-page-verified+curated-annotations",
+    "kind": "manual",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "note": "Free business AI discovery clinic for SME owners, directors and business leaders considering AI adoption. Covers the first five steps of a 12-step transformation framework, including app-guided exercise, solution selection and demos from four providers; larger businesses also get people/governance segments. Organizer asks attendees to complete its AI Toolkit beforehand. Luma lists Dec 15, 2–6 PM at Lifelong Learning Institute. Registration approval status not visible in retrieved page.",
+    "fee": "Free; confirm registration availability.",
+    "fee_label": "Free; confirm registration availability",
+    "annotation_checked_at": "2026-12-13",
+    "annotation_sources": [
+      "https://luma.com/r7tqc2sp"
+    ]
+  },
+  {
+    "id": "manual-raccoon-ai-night-shift-2026-12-15",
+    "name": "The Night Shift: AI That Never Clocks Out",
+    "url": "https://luma.com/hxwuxbho",
+    "start": "2026-12-15T14:00:00+08:00",
+    "end": "2026-12-15T18:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true,
+    "venue": "OGBC Innovation Hub, PLUS, 20 Cecil Street, #04-07, Singapore 049705",
+    "hosts": [
+      "Raccoon AI",
+      "ScalingX"
+    ],
+    "calendar": "Raccoon AI",
+    "source": "organizer-page-verified+curated-annotations",
+    "kind": "manual",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "note": "Invite-only afternoon for leaders in retail, e-commerce, logistics, travel/hospitality and fintech. Live build of an AI customer service agent, personalized AI visibility report, demos of AI employees, Q&A and networking. Organizer lists Dec 15, 2–6 PM at OGBC Innovation Hub. Registration requires review, work email and company website; free to attend. Vendor-led event; no attendee credits stated.",
+    "fee": "Free; invite-only and registration reviewed.",
+    "fee_label": "Free; invite-only",
+    "annotation_checked_at": "2026-12-13",
+    "annotation_sources": [
+      "https://luma.com/hxwuxbho",
+      "https://apexstrategy.io/events/singapore"
+    ]
+  },
+  {
+    "id": "manual-cranberry-agentic-ai-demystified-2026-12-17",
+    "name": "Agentic AI, Demystified: A Hands-on Introduction",
+    "url": "https://luma.com/nhpscyrr",
+    "start": "2026-12-17T18:00:00+08:00",
+    "end": "2026-12-17T21:00:00+08:00",
+    "tz": "Asia/Singapore",
+    "virtual": false,
+    "sg": true,
+    "venue": "Super Co, Holland Village, Singapore",
+    "hosts": [
+      "Cranberry Learn",
+      "Dianne Baunbaek"
+    ],
+    "calendar": "Cranberry Learn",
+    "source": "organizer-page-verified+curated-annotations",
+    "kind": "manual",
+    "first_seen": "2026-12-13",
+    "last_seen": "2026-12-13",
+    "note": "Hands-on introductory session for anyone new to AI agents. Build and run an agent using a real repetitive task; no prior experience required. In-person, 12 participants. Doors 5:30 PM, session 6–9 PM SGT at Super Co, Holland Village. Organizer lists SGD 499 per ticket. Photos may be taken for Cranberry Learn channels; attendees can opt out on arrival. No credits stated.",
+    "fee": "SGD 499 per ticket.",
+    "fee_label": "Paid workshop",
+    "annotation_checked_at": "2026-12-13",
+    "annotation_sources": [
+      "https://luma.com/nhpscyrr",
+      "https://www.cranberrylearn.com/events.html"
+    ]
   }
 ]
